@@ -50,6 +50,7 @@ For each domain that isn't `active`, call `giantcontext:getDomainVerificationIns
   - `parked`: at GoDaddy the name points elsewhere, usually its Parked record. That record comes off.
 - **`dnsHost`**: the company that hosts the domain's DNS, when Giant Context has a guide for it. Name it, so the person knows where to go.
 - **`follows`**: set on a www that rides on its bare domain's certificate. It needs only its A record.
+- **`oneClick`**: set when the DNS host can add the records itself, by Domain Connect. `provider` names the host and `url` is its page for this domain. It is null when the host does not offer it or every record is already in.
 
 A `TXT` record named `_gc-claim` is asked only when another account held or released the name. It shows that this account is the one claiming it.
 
@@ -76,7 +77,9 @@ No tool changes the primary. The person does it in the console, in the website's
 
 ## Tell the person what to do
 
-Give one short list for their DNS host, in the order they do it:
+When `oneClick` is set, give its `url` first. The person opens it, signs in at `provider`, and approves. The host then adds every record the domain lists, and a bare domain's www when the project holds it. Hosts usually take off the old records on those names as they go, so read the records again afterwards: anything `blockers` still names comes off by hand. Give the list below as well, for anyone who would rather add the records themselves.
+
+Otherwise, give one short list for their DNS host, in the order they do it:
 
 ```
 At GoDaddy, for example.com:

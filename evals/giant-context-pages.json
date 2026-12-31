@@ -18,6 +18,7 @@
 		"files": ["evals/files/rye-notes.txt"],
 		"expected_behavior": [
 			"Uses only facts from the notes and the site",
+			"Builds the post itself from the library's sections and starts no paid draft",
 			"Asks which month the 13th falls in, or leaves it marked",
 			"Reuses tags that other posts have",
 			"Leaves the post as a draft and says so"

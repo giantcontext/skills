@@ -42,7 +42,7 @@ Skills that teach your coding agent to run your [Giant Context](https://giantcon
 | [giant-context-layout-fixes](skills/giant-context-layout-fixes/SKILL.md) | Finds why a page on a Giant Context site looks or behaves wrong, such as a button cut off on a phone, an off-brand colour, a gap or a carousel that does nothing, and fixes it with the theme's own classes. | “The book-now button is cut off on my phone.” |
 | [giant-context-lead-follow-up](skills/giant-context-lead-follow-up/SKILL.md) | Reviews new form submissions on a Giant Context site, checks each person against the CRM, tags and logs them, and drafts replies. | “Who filled in the wholesale form in the last two months?” |
 | [giant-context-legal-pages](skills/giant-context-legal-pages/SKILL.md) | Reads a Giant Context site's privacy policy, terms, cookie policy and other legal documents, compares them with what the site's forms, cookies and tracking collect, and prepares a new version as a draft for a person to approve before it is published. | “Does our privacy policy cover the wholesale form?” |
-| [giant-context-members-only-pages](skills/giant-context-members-only-pages/SKILL.md) | Puts pages and posts of a Giant Context site behind a sign-in, and invites, lists and removes the readers who may open them. | “Put the wholesale price list behind a sign-in.” |
+| [giant-context-members-only-pages](skills/giant-context-members-only-pages/SKILL.md) | Puts pages, posts, help center articles and developer docs of a Giant Context site behind a sign-in, and invites, lists and removes the readers who may open them. | “Put the wholesale price list behind a sign-in.” |
 | [giant-context-migration](skills/giant-context-migration/SKILL.md) | Moves the pages, posts and pictures of another website into a Giant Context project, starting from the console's site import, finishing what it leaves by hand, and adding redirects so the old addresses keep working. | “Move our old WordPress site over to Giant Context.” |
 | [giant-context-mind-emails](skills/giant-context-mind-emails/SKILL.md) | Writes the emails a Giant Context project's Mind sends on its own when the moment fits, such as a welcome, a note of thanks or a check-in, each with a trigger description that says when it fits, and changes or stops one. | “Write a welcome email for new wholesale customers.” |
 | [giant-context-mind-review](skills/giant-context-mind-review/SKILL.md) | Goes through the ideas, plans and drafts Mind proposed for a Giant Context project, says why Mind proposed each, and approves, dismisses, accepts, rejects or tidies them as a person decides. | “What is Mind waiting on me for?” |
@@ -84,18 +84,24 @@ If you already connected it under another name, keep it. Each skill tells your a
 
 [Connecting AI agents to your project](https://giantcontext.com/en/kb/integrations/connecting-ai-agents-to-your-project) has the steps for each client. Your agent works with your role, so it can do what you can do and no more.
 
-`giant-context-upload-files` works with a second server, Giant Context Files, which runs on your computer and sends files from one folder to your project's library.
+`giant-context-upload-files` works with a second server, [Giant Context Files](https://github.com/giantcontext/mcp-files), which runs on your computer and sends files from one folder to your project's library.
 
 ## Install
 
-Copy the skills to where your agent looks for them. For Claude Code:
+Start with a few skills, not all of them. Claude Code lists only as many skills as fit in a share of its context, so with every skill installed it can miss the one a request needs. Start with `giant-context`, which knows how the whole platform works, and the skills for the jobs you do most. The seven below cover most first weeks; add another when you ask for something they don't cover.
+
+For Claude Code:
 
 ```bash
 git clone https://github.com/giantcontext/skills.git giantcontext-skills
 
-# For all your projects on this computer
+# For all your projects on this computer: the main skill and a starter few
 mkdir -p ~/.claude/skills
-cp -r giantcontext-skills/skills/* ~/.claude/skills/
+for skill in giant-context giant-context-pages giant-context-editing-content-directly \
+  giant-context-collections giant-context-newsletter giant-context-lead-follow-up \
+  giant-context-monthly-report; do
+  cp -r "giantcontext-skills/skills/$skill" ~/.claude/skills/
+done
 
 # Or one skill for one repository, so your team gets it too
 mkdir -p .claude/skills

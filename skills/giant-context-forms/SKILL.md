@@ -50,6 +50,7 @@ Rules that decide which section fits:
 - **A company name is a text field.** The name field writes into a person's first and last name.
 - **Leave out `form-file-field`.** A form that holds it can't be sent at all. If the user needs files sent, say no form can take an upload today.
 - **Options last longer than labels.** Each option of a dropdown or radio has a `label` and a `value`. A label can be reworded later. A new value starts a new answer, and the entries already stored keep the old one. Choose values that will last, such as `weekly`.
+- **A question can wait for an earlier answer.** A wedding date can show only to someone who chose Wedding, and an address only once Delivery is ticked. A hidden question is never required, and an answer sent for it is not stored. The steps are under Change a form.
 - **Required.** The email field asks for an answer in the visitor's browser. The other fields don't, and no tool here changes that. The server stores an entry with blank answers either way. Say so if the user asks for a required question.
 
 Take the questions from the user. If they gave a topic and no questions, propose a short list and ask. Don't invent prices, dates or options for them.
@@ -65,7 +66,7 @@ What goes live, and when:
 Show the user:
 
 - the project and the form's name
-- each question in order: its kind, its label in every language, its options, and whether it is new, changed or removed
+- each question in order: its kind, its label in every language, its options, the earlier answer that shows it if one does, and whether it is new, changed or removed
 - the message a visitor reads after sending, in every language
 - who is told about each entry
 - the page it goes on, where on the page, and whether that page is live
@@ -134,6 +135,7 @@ Find each section's root, the element that carries `data-gc-section`, in `giantc
 - **Reword a question:** `giantcontext:updateElement` on the label's element, with `words` for its key in every language. The key is the element's `data-gc-key`.
 - **Move a question:** `giantcontext:moveElement` with the question's root and `afterId` or `beforeId`.
 - **Remove a question:** `giantcontext:deleteElement` with the question's root. The entries already stored keep their answers.
+- **Show a question only after an earlier answer:** `giantcontext:updateElement` on the question's root with `attributes` set to `[{ "key": "data-gc-show-when", "value": "<the earlier question's name>" }, { "key": "data-gc-show-when-is", "value": "<the answer>" }]`. The name is the `name` on the earlier question's input in `giantcontext:getContent`, and the answer is an option's `value`, not its label. Leave out `data-gc-show-when-is` to show the question on any answer, such as a ticked box. The earlier question must come before this one, or this one never shows. To show it always again, send both keys with `value: null`.
 - **Change the options of a dropdown or radio:** a person does this in the console's form editor, under Apps > Forms. The tools can only replace the whole question, and its answers would then be stored under a new name.
 
 Then `giantcontext:getContent` with `form` for `locales`. The server may have translated words you didn't send, such as option labels. Read each one and fix it with `giantcontext:updateElement`.

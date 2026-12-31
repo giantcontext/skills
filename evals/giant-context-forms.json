@@ -44,5 +44,17 @@
 			"Says the classes page is live and waits for a yes before the edit",
 			"Checks the page in each language after the change"
 		]
+	},
+	{
+		"skills": ["giant-context-forms"],
+		"query": "On the order form, only ask for the wedding date if they pick Wedding.",
+		"files": [],
+		"expected_behavior": [
+			"Reads the form with getContent and finds the occasion question's name and the Wedding option's value",
+			"Sets data-gc-show-when and data-gc-show-when-is on the wedding date question's root with updateElement, and adds no question",
+			"Checks the occasion question comes before the date, and moves nothing without asking",
+			"Says the change is live at once on every page that shows the form, and waits for a yes",
+			"Says a hidden date is never required and is not stored"
+		]
 	}
 ]

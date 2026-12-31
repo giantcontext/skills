@@ -1,6 +1,6 @@
 ---
 name: giant-context-briefing-a-draft
-description: Has Giant Context's writer design and write a page, post, help article, doc, email or form from a brief, or rework one that exists, and follows the draft until a person accepts or rejects it. Also starts Mind's search for new ideas. Use when someone asks Mind or the platform to draft, write, rebuild or rework something on their Giant Context site, asks whether that draft is ready, or wants Mind to look for ideas now. A page built section by section without Mind belongs to giant-context-pages, and work Mind proposed on its own belongs to giant-context-mind-review.
+description: Has Giant Context's writer design and write a page, post, help article, doc, email or form from a brief, or rework one that exists, and follows the draft until a person accepts or rejects it. Also starts Mind's search for new ideas. Use when someone asks Mind or the platform's writer by name to draft, write, rebuild or rework something on their Giant Context site, asks whether that draft is ready, or wants Mind to look for ideas now. Each draft is paid from the organization's balance. A new page or post asked for without naming Mind is built by hand with giant-context-pages, and work Mind proposed on its own belongs to giant-context-mind-review.
 ---
 
 # Brief a draft
@@ -11,11 +11,11 @@ Tools are written here as `giantcontext:toolName`. If the Giant Context server i
 
 Mind is Giant Context's own marketer. It uses the same writer for the drafts it proposes. Those wait for a person in the Mind queue, which giant-context-mind-review goes through.
 
-## Brief it or edit it
+## Brief it, build it or edit it
 
-- **Brief it** for something new, or to rework a page whose purpose or argument changed: a new section order, a new opening, a page rebuilt around new facts.
+- **Brief it** only when the user asks Mind or the platform's writer for the draft, by name or by asking for a paid draft. Say that it is paid from the balance before you start one.
+- **Build it by hand** for any other new page or post, "write a blog post" included: giant-context-pages, which spends nothing from the balance.
 - **Edit it** for a word, a price, a link, a picture, or one section moved or dropped. giant-context-editing-content-directly does that at once, with no draft. A draft to fix a typo costs balance and ten minutes.
-- **Build it by hand** when the user wants to choose each section: giant-context-pages.
 
 ## Find the project
 

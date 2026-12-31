@@ -1,11 +1,11 @@
 ---
 name: giant-context-members-only-pages
-description: Puts pages and posts of a Giant Context site behind a sign-in, and invites, lists and removes the readers who may open them. Use when someone wants a members-only page, a client portal or a private library, wants to invite or remove a reader, asks who can read the private pages or how readers sign in, or wants a page kept out of the blog and sitemap while its link still works. Readers are site visitors, not people with access to the console.
+description: Puts pages, posts, help center articles and developer docs of a Giant Context site behind a sign-in, and invites, lists and removes the readers who may open them. Use when someone wants a members-only page, a client portal or a private library, wants to invite or remove a reader, asks who can read the private pages or how readers sign in, or wants a page kept out of the blog and sitemap while its link still works. Readers are site visitors, not people with access to the console.
 ---
 
 # Keep pages for members only
 
-A website can ask its readers to sign in. A page or post marked for members shows signed-out visitors the site's sign-in page in its place, and leaves the sitemap, the feed and site search. A reader is a person invited to this one site. They have no console access and no role, and an invited reader can open every members-only page on the site. There is no way to give one reader some pages and not others.
+A website can ask its readers to sign in. A page, post, help center article or developer doc marked for members shows signed-out visitors the site's sign-in page in its place, and leaves the sitemap, the feed and site search. A reader is a person invited to this one site. They have no console access and no role, and an invited reader can open every members-only page on the site. There is no way to give one reader some pages and not others.
 
 Tools are written here as `giantcontext:toolName`. If the Giant Context server is connected under another name, use the tool with the same name from that server. If no connected server has `giantcontext:listMyOrganizations`, stop and ask the user to connect one: the address is `https://mcp.giantcontext.com/mcp`, and they sign in through the browser.
 
@@ -36,22 +36,24 @@ The tools only read these settings. Turning sign-in on or off, choosing how peop
 - `lastActivityAt` is the person's last activity anywhere in the project, such as a form or an email click. It isn't their last visit to the private pages.
 - A site with sign-in off answers an empty list. Say sign-in is off, not that nobody was invited.
 
-**Pages.** `giantcontext:listContents` with `website_page`, then `website_post`. Each row carries `requiresViewerAuth` (members only) and `isListed` (shown in the blog, the sitemap and site search). Report the private ones by name and address. `giantcontext:listProjectUrls` gives each address.
+**Pages.** `giantcontext:listContents` with `website_page`, then `website_post`, then `kb_article` and `developer_doc` for each help center and developer portal. Each row carries `requiresViewerAuth` (members only) and `isListed` (shown in the blog, the sitemap and site search). Report the private ones by name and address. `giantcontext:listProjectUrls` gives each address.
 
 ## Put a page behind a sign-in
 
 1. Check `enabled` from `giantcontext:getWebsiteViewerAuth`. If sign-in is off, a members-only page opens for nobody, members included. Stop and tell the user to turn sign-in on in the console first.
 2. Find the page or post and read it with `giantcontext:getContent`. Note its `requiresViewerAuth` and `isListed`, which are how you put it back.
 3. Ask, as below.
-4. Call `giantcontext:setContentVisibility` with the `contentType` (`website_page` or `website_post`), its id as `contentId`, and `requiresViewerAuth: true`. Send only the flag that changes. A flag you leave out keeps its value.
+4. Call `giantcontext:setContentVisibility` with the `contentType` (`website_page`, `website_post`, `kb_article` or `developer_doc`), its id as `contentId`, and `requiresViewerAuth: true`. Send only the flag that changes. A flag you leave out keeps its value.
 
-Only website pages and posts can be members only. An article, a doc or the home page is refused with `CONTENT_TYPE_NOT_GATEABLE`. Say so, and offer to keep it out of listings instead.
+Pages, posts, help center articles and developer docs can be members only. A home page, a help center's or portal's front page, or a 404 page is refused with `CONTENT_TYPE_NOT_GATEABLE`, since the site would have no way in. Say so, and offer to keep it out of listings instead.
+
+An article or a doc uses the website's sign-in, so it works only when its help center or portal sits under the website's address: `rootUrl` in `giantcontext:getAppSettings` for that app. A help center or portal on a domain of its own has no sign-in yet, and a members-only article there opens for nobody. Say so before you make one members only.
 
 What changes for visitors:
 
 - A signed-out visitor sees the site's sign-in page in place of the page. Its words are a document of their own (`website_sign_in`), shown in the console under Website > Sign in. A change there is live at once.
 - The page leaves the sitemap, the feed and site search, and its words stop being public facts the site's chat may quote.
-- A members-only post that is still listed stays in the blog's list of posts and its tag pages, with its title, excerpt and picture. Only its body is private. To take it out of those lists too, send `isListed: false` in the same call, and say which the user gets.
+- A members-only post that is still listed stays in the blog's list of posts and its tag pages, with its title, excerpt and a lock before its title. Its picture is its featured image or share image, never one from its body. Only its body is private. To take it out of those lists too, send `isListed: false` in the same call, and say which the user gets.
 - Links to the page from other pages still point at it, and lead signed-out visitors to the sign-in page.
 
 To open a page to everyone again, send `requiresViewerAuth: false`.
@@ -94,7 +96,7 @@ This ends the reader's access. The person stays in the CRM with their history, s
 
 Each of these is live or sends something, so show it and wait for a yes. One yes covers the list you showed.
 
-- **Making a page members only, or opening one to everyone:** the page's name and address, what signed-out visitors will see in its place, and for a post whether it stays in the blog's list. If sign-in is off, say that nobody could open it.
+- **Making a page members only, or opening one to everyone:** the page's name and address, what signed-out visitors will see in its place, and for a post whether it stays in the blog's list. If sign-in is off, or an article's help center or a doc's portal is on a domain of its own, say that nobody could open it.
 - **Keeping a page out of listings:** the page, and that its link still works for anyone.
 - **Inviting:** each address, that an email goes out now with a sign-in link, and that every members-only page opens to them.
 - **Removing:** each reader's email and whether they have signed in, that access ends within the hour, and that it can't be undone.
@@ -102,7 +104,7 @@ Each of these is live or sends something, so show it and wait for a yes. One yes
 ## Check the result
 
 1. `giantcontext:setContentVisibility` answers the flags as they are now. Compare them with what you meant.
-2. Making a page members only, or opening it, republishes it. Call `giantcontext:listWorkflowRuns` with `sort: "createdAt:desc"` and the filter `{ "key": "type", "values": ["website-publish"] }`. Wait for the run titled "Gating a page" or "Opening a page" to finish. If it failed, `giantcontext:getWorkflowRun` names the step and the reason.
+2. Making a page members only, or opening it, republishes it. Call `giantcontext:listWorkflowRuns` with `sort: "createdAt:desc"` and the filter `{ "key": "type", "values": ["website-publish"] }`, or `kb-publish` for an article and `developers-publish` for a doc. Wait for the newest run titled "Publishing" to finish. If it failed, `giantcontext:getWorkflowRun` names the step and the reason.
 3. Open the page signed out, at the address from `giantcontext:listProjectUrls`. Expect the sign-in page. For a post, open the blog page too and check the list shows it or leaves it out, as the user chose. If you can't open the site, say what you checked instead.
 4. After an invitation, `giantcontext:listWebsiteViewers` shows the reader with `hasSignedIn: false` until they follow the link.
 

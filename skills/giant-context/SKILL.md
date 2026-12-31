@@ -9,14 +9,15 @@ Giant Context is an AI marketing platform: nine apps (website, email, socials, f
 
 Tools are written here as `giantcontext:toolName`. If the Giant Context server is connected under another name, use the tool with the same name from that server. If no connected server has `giantcontext:listMyOrganizations`, stop and ask the user to connect one: the address is `https://mcp.giantcontext.com/mcp`, and they sign in through the browser.
 
-## Brief it or edit it
+## Build it, edit it or brief it
 
-Most mistakes here come from choosing the wrong one of two ways to make a page.
+Most mistakes here come from choosing the wrong way to make a page.
 
-- **Brief it.** Write what the page is for and every fact it may use, and the platform designs and builds it as a draft in five to fifteen minutes. Use it to make something new, or to rebuild a page whose purpose changed. The giant-context-briefing-a-draft skill has the steps.
+- **Build it.** Make a new page or post yourself as a draft, section by section from the site's library, and publish it after a yes. This is the default for anything new, and it spends nothing from the organization's balance. The giant-context-pages skill has the steps.
 - **Edit it.** Change one element or one section by its id, at once and exactly. Use it to reword, reorder, drop a section or fix a link. The giant-context-editing-content-directly skill has the steps.
+- **Brief it.** Only when the person asks Mind or Giant Context's writer to write it. You write what the page is for and every fact it may use, and the platform designs and builds it as a draft in five to fifteen minutes, paid from the organization's balance. The giant-context-briefing-a-draft skill has the steps.
 
-Rebuilding a page to fix one typo wastes ten minutes. Hand-writing forty sections the builder would have designed wastes an afternoon and looks assembled.
+Briefing a draft to fix one typo costs ten minutes and money for a change one edit makes.
 
 ## Find your way in
 
@@ -62,7 +63,8 @@ Call `giantcontext:getSiteSectionCatalogue` once per site before you build. It l
 ## Live or draft
 
 - A header, footer, layout, sidebar, dialog or form is live on every save, and every published page that wears it is rebuilt. Treat those saves as publishing.
-- A page, post, article, doc or email goes live only once published. `giantcontext:publishContent` publishes (or schedules with a future `publishAt`); `giantcontext:unpublishContent` returns it to draft. Create new pages as drafts.
+- A page, post, help article or developer doc goes live once it is published, and from then on every save to it goes live at once: the save republishes it. An edit to a published page is a public change, the same as publishing. `giantcontext:publishContent` publishes (or schedules with a future `publishAt`); `giantcontext:unpublishContent` returns it to draft. Create new pages as drafts.
+- An email reaches nobody until a send is queued.
 - A save or publish is refused (400, naming each problem) when the markup names a key with no words in a language the project serves, an undefined `vars` variable, a field its data does not have, or a private file. Fix what it names and save again.
 - `giantcontext:listContentVersions` and `giantcontext:restoreContentVersion` undo a save. Restoring appends a version; nothing is lost.
 - A publish, an import and a translation each run in the background as a workflow run. `giantcontext:listWorkflowRuns` lists a project's runs, with how far along each one still going is; `giantcontext:getWorkflowRun` explains one, naming each step that failed it, why, and how many times it was tried.
@@ -90,7 +92,7 @@ A tenet listed in `unwritten` has no document. Ask the person rather than invent
 Mind reads site activity and uploaded files and proposes work in four stages: idea, plan, draft, publish.
 - `giantcontext:listIdeas` (filter `status: pending`), then `giantcontext:approveIdea` or `giantcontext:dismissIdea` with a reason. Approving prepares a plan.
 - `giantcontext:listPlans`, then `giantcontext:approvePlan` (starts a draft) or `giantcontext:rejectPlan`.
-- `giantcontext:generateNewDraft` (from a prompt) and `giantcontext:generateEditDraft` (for an existing item) start a draft yourself. Drafts take 5 to 15 minutes: poll `giantcontext:getDraft` with `lite: true` until `status` is `ready`, then read its `qualityScore`.
+- `giantcontext:generateNewDraft` (from a prompt) and `giantcontext:generateEditDraft` (for an existing item) start a draft yourself. Each is paid from the organization's balance. Drafts take 5 to 15 minutes: poll `giantcontext:getDraft` with `lite: true` until `status` is `ready`, then read its `qualityScore`.
 - `giantcontext:acceptDraft` promotes a ready draft into real content; add `action: publish` only when the user asked to publish. `giantcontext:rejectDraft` discards it. `giantcontext:scheduleDraftAccept` sets a time, which is the only way to land a header or footer change at a chosen moment.
 - `giantcontext:startIdeaGeneration` runs ideation now instead of waiting for the next cycle.
 
@@ -110,8 +112,10 @@ Mind reads site activity and uploaded files and proposes work in four stages: id
 ## Ask before these
 
 Confirm with the user, naming what will happen, before you:
-- publish, or save a header, footer, layout, sidebar, dialog or form (all go live);
+- publish; save a page, post, help article or doc that is published; or save a header, footer, layout, sidebar, dialog or form. Each of these is live at once;
 - queue an email (`giantcontext:createEmailSend` with `queued`) or invite a reader (`giantcontext:inviteWebsiteViewer`, which emails them);
+- send or schedule a social post (`giantcontext:createSocialPost`, `giantcontext:publishSocialPost`). A post that went out stays on the platform, and a retry after an unclear answer can post twice;
+- spend the organization's balance: start a draft (`giantcontext:generateNewDraft`, `giantcontext:generateEditDraft`), approve an idea or a plan (`giantcontext:approveIdea`, `giantcontext:approvePlan`), each of which starts paid writing, or run ideation now (`giantcontext:startIdeaGeneration`). Say that it is paid before you start it;
 - run anything that cannot be undone: `giantcontext:deleteDraft`, `giantcontext:removeWebsiteViewer`, `giantcontext:publishProjectLegalDocument` (a published legal version can never be edited or deleted), a note added with `giantcontext:logCrmActivity`, a field set with `giantcontext:setPersonField`, and a person or a company added to the CRM.
 
 Never empty a trash or delete anything from one for good. A person does that in the console.

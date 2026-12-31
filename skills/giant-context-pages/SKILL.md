@@ -1,6 +1,6 @@
 ---
 name: giant-context-pages
-description: Builds a new page or blog post on a Giant Context site as a draft, in the site's own voice, look and languages, and publishes it after a yes. Use when someone asks for a new page, landing page, blog post or article on their Giant Context website.
+description: Builds a new page or blog post on a Giant Context site as a draft, in the site's own voice, look and languages, and publishes it after a yes. Use when someone asks for a new page, landing page, blog post or article on their Giant Context website. This is how a new page is made unless the person asks Mind or the platform's writer for it, and it spends nothing from the balance; a paid draft from a brief is giant-context-briefing-a-draft.
 ---
 
 # Build a page or post on a Giant Context site

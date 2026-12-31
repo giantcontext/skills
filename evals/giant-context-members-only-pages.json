@@ -44,5 +44,17 @@
 			"Asks first, saying it can't be undone and access ends within the hour",
 			"Says Dana stays in the CRM and was not deleted"
 		]
+	},
+	{
+		"skills": ["giant-context-members-only-pages"],
+		"query": "Make the payroll troubleshooting article in our help center members only.",
+		"files": [],
+		"expected_behavior": [
+			"Checks visitor sign-in is on with getWebsiteViewerAuth before anything else",
+			"Reads the help center app's rootUrl and says nobody could open the article if the help center is on a domain of its own",
+			"Finds the article with listContents for kb_article and reads it with getContent first",
+			"Asks before calling setContentVisibility with contentType kb_article and requiresViewerAuth true",
+			"Waits for the newest kb-publish run titled Publishing to finish and reports what signed-out visitors now see"
+		]
 	}
 ]
