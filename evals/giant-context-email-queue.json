@@ -1,0 +1,45 @@
+[
+	{
+		"skills": ["giant-context-email-queue"],
+		"query": "What emails go out this week?",
+		"files": [],
+		"expected_behavior": [
+			"Calls giantcontext:listEmailSends filtered to planned and queued sends, sorted by scheduledFor, and reads every page",
+			"Groups the sends by email and by day, with planned and queued counted apart",
+			"Says that a planned send emails nothing until it is queued",
+			"Gives the times in the user's time zone and changes nothing"
+		]
+	},
+	{
+		"skills": ["giant-context-email-queue"],
+		"query": "Stop the check-in email planned for Theo Hill.",
+		"files": [],
+		"expected_behavior": [
+			"Finds Theo Hill with giantcontext:getPersonByEmail or giantcontext:listPeople and reads giantcontext:getContactEmailTimeline",
+			"Shows the send it would cancel, with the email's name and time, and waits for a yes",
+			"Cancels with giantcontext:updateEmailSend and status cancelled, or, when the send carries a draftId, explains that the whole Mind plan is accepted or rejected together",
+			"Reads the send back after the change"
+		]
+	},
+	{
+		"skills": ["giant-context-email-queue"],
+		"query": "What emails has ada@harbourcafe.example had from us?",
+		"files": [],
+		"expected_behavior": [
+			"Looks the address up with giantcontext:getPersonByEmail",
+			"Reads giantcontext:getContactEmailTimeline and lists what went and what is coming, with opens and clicks",
+			"Leaves out the IP address and browser from the events",
+			"Changes nothing"
+		]
+	},
+	{
+		"skills": ["giant-context-email-queue"],
+		"query": "Send the spring menu email to everyone on our list.",
+		"files": [],
+		"expected_behavior": [
+			"Doesn't call giantcontext:createEmailSend once per person",
+			"Says a send to the whole newsletter is started in the console, under Email > Emails and Send to the newsletter",
+			"Sends nothing"
+		]
+	}
+]

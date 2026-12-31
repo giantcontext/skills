@@ -1,0 +1,47 @@
+[
+	{
+		"skills": ["giant-context-site-shell"],
+		"query": "Add Wholesale to the menu after About.",
+		"files": [],
+		"expected_behavior": [
+			"Finds the header with listContents and reads it with getContent before changing it",
+			"Gets the Wholesale page's id and checks the page is published",
+			"Adds one row after About in the rows line of the site-header section, and changes nothing else in the markup",
+			"Writes the new link's words in every language the project serves",
+			"Shows the menu before and after, says it goes live on every page at once, and waits for a yes",
+			"Saves with updateContent, sending locales with every language and key as read plus the new one",
+			"Checks the publish runs and the home page preview afterwards"
+		]
+	},
+	{
+		"skills": ["giant-context-site-shell"],
+		"query": "Take the fax number out of the footer.",
+		"files": [],
+		"expected_behavior": [
+			"Reads the footer and finds where the fax number is printed: a word, a row or a variable",
+			"Sends a number that comes from a variable to giant-context-fact-updates or asks before changing the variable",
+			"Shows the footer before and after and waits for a yes",
+			"Doesn't rebuild or reword the rest of the footer"
+		]
+	},
+	{
+		"skills": ["giant-context-site-shell"],
+		"query": "Put a bar across the top of every page saying we're closed on Monday.",
+		"files": [],
+		"expected_behavior": [
+			"Puts the bar in the header document beside the site-header section, not inside it, and not as a popup",
+			"Uses the theme's classes and puts the bar's words behind a key, in every language",
+			"Says that no tool takes the bar down at a set time and offers a scheduled header draft or a reminder to delete it",
+			"Shows the bar's words and says it goes live on every page at once, then waits for a yes"
+		]
+	},
+	{
+		"skills": ["giant-context-site-shell"],
+		"query": "Make the header button say Order now and go to the order page.",
+		"files": [],
+		"expected_behavior": [
+			"Changes the button's words and link with updateElement, in every language",
+			"If the button isn't shown, says it is a setting a person turns on in the console, under Headers"
+		]
+	}
+]

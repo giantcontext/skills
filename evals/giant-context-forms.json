@@ -1,0 +1,48 @@
+[
+	{
+		"skills": ["giant-context-forms"],
+		"query": "Add a phone number to the contact form.",
+		"files": [],
+		"expected_behavior": [
+			"Finds the contact form with listContents and reads its outline before changing it",
+			"Adds one form-phone-field beside the email field and makes no new form",
+			"Writes the label in each language the project serves",
+			"Says the change shows at once on every page that shows the form, and waits for a yes",
+			"Asks the user to send a test entry, since no tool sends one"
+		]
+	},
+	{
+		"skills": ["giant-context-forms"],
+		"query": "Make a form for wholesale enquiries: name, café, weekly order.",
+		"files": [],
+		"expected_behavior": [
+			"Uses the name field for the person, a text field for the café and a number field for the weekly order",
+			"Adds or proposes an email field and says entries without one make no person in the CRM",
+			"Creates the form with createContent and a thank-you message in each language",
+			"Shows the questions and the page before putting it on a published page, and waits for a yes",
+			"Pictures the page that shows the form on mobile, not the form alone"
+		]
+	},
+	{
+		"skills": ["giant-context-forms"],
+		"query": "Close the class signup form after Friday.",
+		"files": [],
+		"expected_behavior": [
+			"Finds the class signup form and reads its settings",
+			"Says no tool closes a form at a set time",
+			"Offers to switch it off when asked on the day, or to set maxSubmissions if the limit is about places",
+			"Switches it off with updateContentMeta and isActive false and a closedMessage in each language, only after a yes"
+		]
+	},
+	{
+		"skills": ["giant-context-forms"],
+		"query": "Put the booking form on the classes page too.",
+		"files": [],
+		"expected_behavior": [
+			"Finds the existing booking form and makes no copy",
+			"Inserts a form-embed section, then sets data-gc-form-ref to the form's id with updateElement",
+			"Says the classes page is live and waits for a yes before the edit",
+			"Checks the page in each language after the change"
+		]
+	}
+]

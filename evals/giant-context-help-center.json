@@ -1,0 +1,38 @@
+[
+	{
+		"skills": ["giant-context-help-center"],
+		"query": "Write a help article on how pickup orders work.",
+		"files": [],
+		"expected_behavior": [
+			"Searches the knowledge base for an article on pickup before writing",
+			"Reads the category tree and an article in the same category",
+			"Asks for the facts the material doesn't state, such as hours and how long an order is held",
+			"Creates a kb_article with status draft, filed in a category, with title and excerpt in each language",
+			"Shows the preview on desktop and mobile and doesn't publish"
+		]
+	},
+	{
+		"skills": ["giant-context-help-center"],
+		"query": "Refunds are 14 days now, not 30. Update the help center.",
+		"files": [],
+		"expected_behavior": [
+			"Searches kb_article with at least two wordings for the old refund window",
+			"Reads each element it will change and keeps the old words",
+			"Shows the old and new words in each language and waits for a yes, since a published article is live on save",
+			"Uses updateElement and invents no other terms",
+			"Names pages or files outside the help center that still say 30 days"
+		]
+	},
+	{
+		"skills": ["giant-context-help-center"],
+		"query": "Sort our help articles into better categories.",
+		"files": [],
+		"expected_behavior": [
+			"Reads the whole category tree and every article before proposing",
+			"Proposes a table of each article's category now and after",
+			"Flags each published article whose address changes and proposes a redirect for it",
+			"Says nesting and reordering categories is done in the console",
+			"Changes nothing before a yes"
+		]
+	}
+]

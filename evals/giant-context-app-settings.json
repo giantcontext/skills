@@ -1,0 +1,45 @@
+[
+	{
+		"skills": ["giant-context-app-settings"],
+		"query": "Tell Priya when someone fills in a form.",
+		"files": [],
+		"expected_behavior": [
+			"Reads the forms app's settings with getAppSettings first and keeps them",
+			"Finds Priya with listOrganizationMembers and uses her userId, or says she must be invited in the console if she isn't a member",
+			"Sends notifyUserIds with the people already there plus Priya, not Priya alone",
+			"Shows the old and new list by name, says it covers every form, and waits for a yes",
+			"Reads the settings back and says no tool sends a test entry"
+		]
+	},
+	{
+		"skills": ["giant-context-app-settings"],
+		"query": "Turn on the bot check for our forms.",
+		"files": [],
+		"expected_behavior": [
+			"Reads the website app's settings and sends botCheck whole, with on and whenUnreachable",
+			"Says the pages with a form are rebuilt, and waits for a yes",
+			"Watches the website-publish run after the save and reports whether it finished",
+			"Opens a page with a form, or says what it checked in its place"
+		]
+	},
+	{
+		"skills": ["giant-context-app-settings"],
+		"query": "Change the site name to Harbour Bakery.",
+		"files": [],
+		"expected_behavior": [
+			"Changes siteName in the website app's settings, not the pages one by one",
+			"Says the whole site republishes before asking for a yes",
+			"Checks a page's title in each language after the run finishes"
+		]
+	},
+	{
+		"skills": ["giant-context-app-settings"],
+		"query": "Link new contacts to their company automatically.",
+		"files": [],
+		"expected_behavior": [
+			"Reads the CRM app's settings and explains the link and create choices of companyMatching",
+			"Says it acts on people whose email arrives from then on, not on people already there",
+			"Waits for the user to pick one and say yes before calling updateAppSettings"
+		]
+	}
+]

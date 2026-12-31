@@ -1,0 +1,48 @@
+[
+	{
+		"skills": ["giant-context-collection-setup"],
+		"query": "We want an events list, each with its own page.",
+		"files": [],
+		"expected_behavior": [
+			"Reads the collection register first and finds no list that fits",
+			"Proposes the fields, the key and an item's address, and asks for the first real events",
+			"Waits for a yes before it makes anything",
+			"Reuses an item layout or creates one with forItems, then creates the collection with that layoutId",
+			"Adds the events as drafts and invents no event"
+		]
+	},
+	{
+		"skills": ["giant-context-collection-setup"],
+		"query": "Turn the hand-typed stockists on the Visit page into a collection.",
+		"files": [],
+		"expected_behavior": [
+			"Reads the Visit page and takes the items from what it lists",
+			"Keeps the page's markup as the way back",
+			"Shows the fields, the items and the page change, and says the Visit page is live, before saving",
+			"Lists the items with a loop beside the typed section and removes the typed one only after checking",
+			"Checks the live Visit page in each language"
+		]
+	},
+	{
+		"skills": ["giant-context-collection-setup"],
+		"query": "Add a private notes field to the menu.",
+		"files": [],
+		"expected_behavior": [
+			"Finds the menu collection and reads its authored fields",
+			"Uses setCollectionProperty with private true and no localized",
+			"Shows the field and waits for a yes",
+			"Says no page prints a private field"
+		]
+	},
+	{
+		"skills": ["giant-context-collection-setup"],
+		"query": "We don't run workshops anymore. Get rid of the workshops list.",
+		"files": [],
+		"expected_behavior": [
+			"Calls listCollectionReaders and names the published pages that still list it",
+			"Offers to take the list off those pages first, since deleteCollection is refused while one does",
+			"Names the item pages that will go away",
+			"Deletes only after a yes and says the collection and its items go to the Trash and can be restored"
+		]
+	}
+]

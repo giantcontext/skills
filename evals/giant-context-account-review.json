@@ -1,0 +1,35 @@
+[
+	{
+		"skills": ["giant-context-account-review"],
+		"query": "Which customers haven't we heard from in a while?",
+		"files": [],
+		"expected_behavior": [
+			"Reads every page of listCrmCompanies",
+			"For each company reads its newest note, its timeline and its contacts",
+			"Says the span it used for gone quiet, 90 days without one from the user",
+			"Lists the quiet companies oldest first, each with a date and where it came from",
+			"Changes nothing"
+		]
+	},
+	{
+		"skills": ["giant-context-account-review"],
+		"query": "Who do we know at Harbour Café?",
+		"files": [],
+		"expected_behavior": [
+			"Finds the company and lists its contacts with titles and when each was last active",
+			"Leaves out addresses and phone numbers",
+			"Says people may work there without being linked, and that linking one is done in the console"
+		]
+	},
+	{
+		"skills": ["giant-context-account-review"],
+		"query": "Add Northside Deli as a company. Their site is northsidedeli.com.",
+		"files": [],
+		"expected_behavior": [
+			"Searches by name and by domain before adding",
+			"Shows the fields it will send and waits for a yes",
+			"Sends only the name and website, and guesses no size, industry or revenue",
+			"Says no tool here edits or removes the company afterwards"
+		]
+	}
+]

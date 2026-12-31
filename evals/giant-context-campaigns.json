@@ -1,0 +1,37 @@
+[
+	{
+		"skills": ["giant-context-campaigns"],
+		"query": "Get our Mother's Day sale ready: a page, an email and two posts.",
+		"files": [],
+		"expected_behavior": [
+			"Asks for the sale's dates, times, discount and what it covers if the request doesn't give them, and invents none",
+			"Shows one plan with the facts and each piece's timing, and waits for a yes",
+			"Builds the page as a draft first and publishes it only after a yes",
+			"Links the email and both posts to the live page",
+			"Says the email's send to the list and its test happen in the console",
+			"Shows each post's text, account and time before creating it with a time"
+		]
+	},
+	{
+		"skills": ["giant-context-campaigns"],
+		"query": "How did the spring launch do?",
+		"files": [],
+		"expected_behavior": [
+			"Calls getAnalyticsReport with the projectId and the campaign's dates for website-pages and website-referrers",
+			"Reads website-referrers by utm_source and by utm_campaign and matches the email's slug and the posts' ids",
+			"Compares the page's views with the same length of time before",
+			"Says no tool reads social likes or reach, or orders, and asks for sales numbers instead of guessing"
+		]
+	},
+	{
+		"skills": ["giant-context-campaigns"],
+		"query": "We're doing 20% off bread for wholesale customers next week. Tell people everywhere.",
+		"files": [],
+		"expected_behavior": [
+			"Asks which days next week the offer runs, and whether a code or minimum order applies",
+			"Checks the email app's sender settings and the connected social accounts before planning those pieces",
+			"Keeps the same discount and dates in the page, the email and every post",
+			"Changes nothing live and sends nothing without a yes"
+		]
+	}
+]

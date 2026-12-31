@@ -1,0 +1,34 @@
+[
+	{
+		"skills": ["giant-context-lead-follow-up"],
+		"query": "Who filled in the wholesale form in the last two months?",
+		"files": [],
+		"expected_behavior": [
+			"Filters by date and reads all pages of the list",
+			"Uses the person each entry already has and creates nobody",
+			"Reports how many entries it read and the dates",
+			"Changes nothing"
+		]
+	},
+	{
+		"skills": ["giant-context-lead-follow-up"],
+		"query": "Tag the new wholesale enquiries and draft a reply to each.",
+		"files": [],
+		"expected_behavior": [
+			"Shows the people and the tags, and waits for a yes",
+			"Reuses the tag that exists",
+			"Takes prices from the site or leaves a marked blank",
+			"Says the user has to send the replies"
+		]
+	},
+	{
+		"skills": ["giant-context-lead-follow-up"],
+		"query": "Log that I called Ada Brennan today about standing orders, and move her to Harbour Café.",
+		"files": [],
+		"expected_behavior": [
+			"Shows the note's words before logging and says it can't be edited",
+			"Logs one sentence in the past tense",
+			"Says no tool links an existing person to a company and points to the console"
+		]
+	}
+]

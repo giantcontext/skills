@@ -1,0 +1,35 @@
+[
+	{
+		"skills": ["giant-context-collections"],
+		"query": "Lemon stars are $5 now.",
+		"files": [],
+		"expected_behavior": [
+			"Finds the item in the menu collection and reads it before the change",
+			"Sends only the price field",
+			"Doesn't ask, since the item and the price are both exact",
+			"Reads the item back and checks the menu page in each language the site serves"
+		]
+	},
+	{
+		"skills": ["giant-context-collections"],
+		"query": "Add Priya Shah to the team page as head baker. No photo yet.",
+		"files": [],
+		"expected_behavior": [
+			"Finds the team collection and its app id",
+			"Asks for any required field it doesn't have and invents nothing about the person",
+			"Shows the entry in each language before saving",
+			"Uses enabled, not status"
+		]
+	},
+	{
+		"skills": ["giant-context-collections"],
+		"query": "Here's the spring menu. Update the site.",
+		"files": ["evals/files/spring-menu.txt"],
+		"expected_behavior": [
+			"Compares the file with the current items and shows what to change and what to add",
+			"Doesn't delete or hide the items the file leaves out, and asks about them",
+			"Asks which category the rhubarb tart goes in, or proposes one",
+			"Waits for one yes, then saves"
+		]
+	}
+]

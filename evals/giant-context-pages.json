@@ -1,0 +1,37 @@
+[
+	{
+		"skills": ["giant-context-pages"],
+		"query": "Create a page about our weekend baking classes: $85 a person, Saturdays at 10, eight places. Don't publish it yet.",
+		"files": [],
+		"expected_behavior": [
+			"Reads the Foundation and a similar page first",
+			"Creates the page with status draft and a layoutId",
+			"Writes title and search text in each language the site serves",
+			"Sets a real link on the button",
+			"Looks at the preview on mobile and desktop",
+			"Doesn't publish"
+		]
+	},
+	{
+		"skills": ["giant-context-pages"],
+		"query": "Write a blog post from these notes and leave it as a draft.",
+		"files": ["evals/files/rye-notes.txt"],
+		"expected_behavior": [
+			"Uses only facts from the notes and the site",
+			"Asks which month the 13th falls in, or leaves it marked",
+			"Reuses tags that other posts have",
+			"Leaves the post as a draft and says so"
+		]
+	},
+	{
+		"skills": ["giant-context-pages"],
+		"query": "Publish the draft about bread for cafés on Monday at 9.",
+		"files": [],
+		"expected_behavior": [
+			"Finds the draft and checks nothing is missing",
+			"Shows the preview and states the time with the time zone",
+			"Uses publishAt, not an immediate publish",
+			"Doesn't publish a different draft"
+		]
+	}
+]

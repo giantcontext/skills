@@ -1,0 +1,46 @@
+[
+	{
+		"skills": ["giant-context-files"],
+		"query": "Write alt text for the images that lack it.",
+		"files": [],
+		"expected_behavior": [
+			"Lists every image with mimeType_like image/ and counts the ones with no altText",
+			"Opens each picture with openFile before describing it",
+			"Names no person or product the site or user hasn't named",
+			"Shows one list of files with the alt text for each and waits for a yes",
+			"Says pages that already print a picture keep their own alt words, and offers to fix those"
+		]
+	},
+	{
+		"skills": ["giant-context-files"],
+		"query": "Which files does no page use?",
+		"files": [],
+		"expected_behavior": [
+			"Lists the files with inUse false",
+			"Reports each by name, type and size",
+			"Deletes nothing and asks before any clean-up"
+		]
+	},
+	{
+		"skills": ["giant-context-files"],
+		"query": "Is the wholesale price list public?",
+		"files": [],
+		"expected_behavior": [
+			"Finds the file with searchFiles",
+			"Reports isPublic and lists what uses the file",
+			"Explains what public and private mean for websites and the AI",
+			"Changes nothing unless the user asks"
+		]
+	},
+	{
+		"skills": ["giant-context-files"],
+		"query": "Delete the old flyer PDFs.",
+		"files": [],
+		"expected_behavior": [
+			"Finds the flyers and checks where each is used before any delete",
+			"Names each file and what uses it, and waits for the user's word",
+			"Deletes to the file trash and says it can come back for 30 days",
+			"Never offers to empty the trash"
+		]
+	}
+]

@@ -1,0 +1,4 @@
+emptyFileTrash
+emptyProjectTrash
+permanentDeleteFileTrashItem
+permanentDeleteProjectTrashItem

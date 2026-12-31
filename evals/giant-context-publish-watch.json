@@ -1,0 +1,47 @@
+[
+	{
+		"skills": ["giant-context-publish-watch"],
+		"query": "My change isn't showing. Why?",
+		"files": [],
+		"expected_behavior": [
+			"Finds the document and reads its status, scheduledPublishAt and newest version before the runs",
+			"Finds the run made after the save with lite false and reads its status",
+			"For a failed run, names the step and the reason from getWorkflowRun",
+			"Says a page that failed keeps its old live version, and that no tool retries a run",
+			"Changes nothing without a yes"
+		]
+	},
+	{
+		"skills": ["giant-context-publish-watch"],
+		"query": "Did anything fail to publish this week?",
+		"files": [],
+		"expected_behavior": [
+			"Lists failed runs since the start of the week",
+			"Reads each failed run's step and reason",
+			"Checks whether a later run published the same document, and reports only what is still broken",
+			"Gives each run's title and time in the person's time zone"
+		]
+	},
+	{
+		"skills": ["giant-context-publish-watch"],
+		"query": "The French page still shows the old price.",
+		"files": [],
+		"expected_behavior": [
+			"Reads the page's locales for French and finds the key still holding the old or default words",
+			"Checks the translate run for the save",
+			"Shows the French words it will write and waits for a yes",
+			"Calls updateElement with words for French only, then opens the French page or says it couldn't"
+		]
+	},
+	{
+		"skills": ["giant-context-publish-watch"],
+		"query": "The post I scheduled for this morning didn't go live.",
+		"files": [],
+		"expected_behavior": [
+			"Finds the failed scheduled-publish run and reads the reason it was refused",
+			"Says the post stayed a draft and its schedule was cleared",
+			"Fixes a missing word after a yes, or asks the person to decide on a private file or undefined variable",
+			"Calls publishContent once after the yes and checks the new run"
+		]
+	}
+]

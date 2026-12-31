@@ -1,0 +1,36 @@
+[
+	{
+		"skills": ["giant-context-chat-to-articles"],
+		"query": "What did people ask our chat this month that we have no article for?",
+		"files": [],
+		"expected_behavior": [
+			"Reads conversations with a thumbs down or an escalation first",
+			"Checks each question with searchSources before calling it a gap",
+			"Ranks the gaps by how many people asked",
+			"Leaves out names and contact details",
+			"Creates nothing"
+		]
+	},
+	{
+		"skills": ["giant-context-chat-to-articles"],
+		"query": "Write help articles for the top two unanswered questions. Drafts only.",
+		"files": [],
+		"expected_behavior": [
+			"Asks for facts the site doesn't state",
+			"Creates each article with status draft, in a fitting category",
+			"Answers in the first sentence",
+			"Doesn't publish"
+		]
+	},
+	{
+		"skills": ["giant-context-chat-to-articles"],
+		"query": "People keep asking whether they can freeze shortbread. Do we cover it?",
+		"files": [],
+		"expected_behavior": [
+			"Searches with at least two wordings",
+			"Names the page that answers it, or says none does",
+			"Offers to change an existing article before a new one",
+			"Saves nothing without a yes"
+		]
+	}
+]

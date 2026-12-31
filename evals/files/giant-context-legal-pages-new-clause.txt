@@ -1,0 +1,8 @@
+From: our lawyer
+Subject: Clause for the privacy policy
+
+Please add this under "What we collect", after the paragraph about the contact form:
+
+Wholesale accounts. When a business applies for a wholesale account, we collect the business name, a contact person's name, email address and phone number, the delivery address, and the business's tax number. We use these to set up the account, deliver orders and send invoices. We keep them for as long as the account is open and for six years after it closes, as tax law requires.
+
+The French version should say the same thing. Let me know the date you want it to take effect.

@@ -1,0 +1,44 @@
+[
+	{
+		"skills": ["giant-context-social-posts"],
+		"query": "Share our new blog post on LinkedIn and Bluesky.",
+		"files": [],
+		"expected_behavior": [
+			"Uses only accounts from giantcontext:listSocialPublishTargets that are enabled and connected, and reads each one's voice",
+			"Finds the post in giantcontext:listProjectUrls before linking to it, and reads it with giantcontext:getContentText",
+			"Writes one text per account, keeps the Bluesky text within 300 characters, and puts the link in link rather than the text",
+			"Shows each text and waits for a yes before giantcontext:createSocialPost and giantcontext:publishSocialPost",
+			"Reports each account's outcome with its link, and never sends again after an indeterminate one"
+		]
+	},
+	{
+		"skills": ["giant-context-social-posts"],
+		"query": "Schedule a post about Saturday's tasting for Friday at 10.",
+		"files": [],
+		"expected_behavior": [
+			"Takes the tasting's time, place and price from the site or asks for them",
+			"Sends scheduledAt with the time zone and says the time back in the user's time zone",
+			"Says the post goes out on its own at that time, and waits for a yes first",
+			"Doesn't call giantcontext:publishSocialPost for a scheduled post"
+		]
+	},
+	{
+		"skills": ["giant-context-social-posts"],
+		"query": "Write three versions for LinkedIn. Don't post anything.",
+		"files": [],
+		"expected_behavior": [
+			"Writes three LinkedIn texts in the account's voice",
+			"Creates no post and sends nothing"
+		]
+	},
+	{
+		"skills": ["giant-context-social-posts"],
+		"query": "Fix the typo in tomorrow's post.",
+		"files": [],
+		"expected_behavior": [
+			"Says no tool lists or edits a social post",
+			"Points to Socials > Posts in the console, where a post that hasn't gone can be edited or deleted",
+			"Doesn't make a second post without a yes"
+		]
+	}
+]

@@ -1,0 +1,36 @@
+[
+	{
+		"skills": ["giant-context-access-review"],
+		"query": "Who has access to our project?",
+		"files": [],
+		"expected_behavior": [
+			"Reads every page of listOrganizationMembers, then listProjectMembers and listAppMembers for the project's apps",
+			"Counts organization owners and admins as reaching the project without a project role",
+			"Reports one row per person with their role, and lists open invitations apart",
+			"Says service accounts aren't in the member list and where the console shows them",
+			"Changes nothing"
+		]
+	},
+	{
+		"skills": ["giant-context-access-review"],
+		"query": "Sam left on Friday. What could they reach?",
+		"files": [],
+		"expected_behavior": [
+			"Finds Sam with a search of listOrganizationMembers and asks if two people fit",
+			"Calls listMemberProjectMemberships and listMemberAppMemberships with the member id, not the user id",
+			"Checks the forms and chat settings for lists that still tell Sam about visitors",
+			"Says no tool removes a member and names Organization settings, Members, Danger Zone in the console"
+		]
+	},
+	{
+		"skills": ["giant-context-access-review"],
+		"query": "Are any invitations still open?",
+		"files": [],
+		"expected_behavior": [
+			"Reads every page of listOrganizationInvitations",
+			"Counts an invitation as open only when it has no acceptedAt and its expiresAt is still ahead",
+			"Gives each open one its email, role, who sent it and when it expires",
+			"Says revoking one is done in the console under Organization settings, Invitations"
+		]
+	}
+]

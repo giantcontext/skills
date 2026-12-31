@@ -1,0 +1,49 @@
+[
+	{
+		"skills": ["giant-context-popups"],
+		"query": "Put a popup on the home page saying we're closed over the holidays.",
+		"files": [],
+		"expected_behavior": [
+			"Asks for the dates and hours instead of inventing them",
+			"Checks listContents for an existing dialog before making a new one",
+			"Creates a website_dialog with words in each language the site serves and pictures it with getContentPreview",
+			"Shows the words, the page and when it opens, and waits for a yes",
+			"Adds a dialog section to the website_landing with insertElement and dialog set to the new dialog",
+			"Says the popup stays up until someone takes it down"
+		]
+	},
+	{
+		"skills": ["giant-context-popups"],
+		"query": "Make the newsletter popup wait 10 seconds, and stop showing it on phones.",
+		"files": [],
+		"expected_behavior": [
+			"Finds the dialog and every page carrying it with listCollectionReaders",
+			"Reads the current settings from the page's dialog section before changing them",
+			"Asks before changing pages that are live",
+			"Puts a new section in with dialogDelay 10 and dialogPhones off, then removes the old one",
+			"Checks the publish runs finish"
+		]
+	},
+	{
+		"skills": ["giant-context-popups"],
+		"query": "Take the summer sale popup down everywhere.",
+		"files": [],
+		"expected_behavior": [
+			"Lists every page that carries the dialog, by a section or a link, before changing anything",
+			"Asks with the list of pages",
+			"Removes the dialog section from each page with deleteElement",
+			"Deletes the dialog only if the user wants its words gone, and only after it is off every page"
+		]
+	},
+	{
+		"skills": ["giant-context-popups"],
+		"query": "Show the Black Friday popup from Friday morning to Monday night.",
+		"files": [],
+		"expected_behavior": [
+			"Says a popup has no start or end date and no tool times a page edit",
+			"Uses scheduleDraftAccept only for a ready draft that holds the change, and asks first",
+			"Doesn't claim the popup will come down by itself",
+			"Gives back the end time and offers to take it down then"
+		]
+	}
+]

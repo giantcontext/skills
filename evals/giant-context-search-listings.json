@@ -1,0 +1,48 @@
+[
+	{
+		"skills": ["giant-context-search-listings"],
+		"query": "Which of our pages have no Google description?",
+		"files": [],
+		"expected_behavior": [
+			"Calls listProjectUrls with lite false and reads every page of the list",
+			"Lists each published page with no seo.description, in each language the project serves",
+			"Says that an empty description leaves the search engine to pick a line from the page",
+			"Changes nothing"
+		]
+	},
+	{
+		"skills": ["giant-context-search-listings"],
+		"query": "Write better Google titles for our five most visited pages.",
+		"files": [],
+		"expected_behavior": [
+			"Runs getAnalyticsReport with website-pages and the projectId to find the five pages",
+			"Reads each page with getContentText before writing its title",
+			"Counts the shown title with the site's name added and keeps it under 60 characters",
+			"Shows a table of old and new titles in each language and waits for a yes before updateContentMeta",
+			"Sends every language inside seo and leaves the slug alone",
+			"Reads the fields back and says that no tool shows rankings or clicks"
+		]
+	},
+	{
+		"skills": ["giant-context-search-listings"],
+		"query": "Two of our pages show the same title in Google. Can you fix that?",
+		"files": [],
+		"expected_behavior": [
+			"Finds the pages whose shown titles repeat from listProjectUrls with lite false",
+			"Writes a distinct title for each from what each page says",
+			"Asks before saving and saves with updateContentMeta",
+			"Doesn't call submitContentToSearchEngines unasked, since a save already tells search engines"
+		]
+	},
+	{
+		"skills": ["giant-context-search-listings"],
+		"query": "Our help articles look bad when people share them on LinkedIn.",
+		"files": [],
+		"expected_behavior": [
+			"Narrows listProjectUrls to the knowledge base app",
+			"Explains that the share card is drawn from the title, description and brand when seo.image is empty",
+			"Uses kb_article as the contentType when saving",
+			"Doesn't set seo.image to a private file"
+		]
+	}
+]

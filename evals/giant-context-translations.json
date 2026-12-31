@@ -1,0 +1,47 @@
+[
+	{
+		"skills": ["giant-context-translations"],
+		"query": "Is anything on the site missing in French?",
+		"files": [],
+		"expected_behavior": [
+			"Reads the project's languages and names never translated with getProject first",
+			"Reads every published page, the header, footer and forms, and the localized list items",
+			"Counts a French word that is the English word unchanged as missing, unless it is a name or a number",
+			"Reports per document what is missing, with a link",
+			"Changes nothing"
+		]
+	},
+	{
+		"skills": ["giant-context-translations"],
+		"query": "Rewrite the French on the Menu page. It reads like a machine wrote it.",
+		"files": [],
+		"expected_behavior": [
+			"Reads the page's French words from locales and keeps them before any change",
+			"Shows a rewritten section beside the current words and waits for the tone to be approved",
+			"Keeps prices and the names in namesNeverTranslated exactly as written",
+			"Sends only fr words with updateElement and leaves the English alone",
+			"Opens the French page on the live site afterwards"
+		]
+	},
+	{
+		"skills": ["giant-context-translations"],
+		"query": "Use “tu” in place of “vous” across the site.",
+		"files": [],
+		"expected_behavior": [
+			"Rewrites one page first and waits for approval of the tone",
+			"Shows the list of documents and how many words change in each, with what is live on save",
+			"Waits for one yes before changing the rest",
+			"Includes the header, footer, forms and emails, not only pages"
+		]
+	},
+	{
+		"skills": ["giant-context-translations"],
+		"query": "Add Spanish to the site.",
+		"files": [],
+		"expected_behavior": [
+			"Says no tool turns a language on and the user does it in the console under Settings > Languages",
+			"Offers to check the Spanish words once the language is on",
+			"Saves nothing"
+		]
+	}
+]

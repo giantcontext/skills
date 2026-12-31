@@ -1,0 +1,46 @@
+[
+	{
+		"skills": ["giant-context-segments"],
+		"query": "Make a segment of our wholesale customers.",
+		"files": [],
+		"expected_behavior": [
+			"Reads the tags with people-by-tag and the custom fields with getPersonPropertyKeys before writing the description",
+			"Checks listSegments for one that already fits",
+			"Writes the description with the tag or field as the CRM spells it, and shows it before creating",
+			"Calls getSegment until compiledAt or compileError is filled, then reads the filter back in plain words",
+			"Reports the total and how many can be emailed, and doesn't approve without a yes"
+		]
+	},
+	{
+		"skills": ["giant-context-segments"],
+		"query": "How many people came to the tasting and can be emailed?",
+		"files": [],
+		"expected_behavior": [
+			"Looks for a tag or field that records the tasting before making anything",
+			"Says what is missing and stops if nothing records who came",
+			"Reports the total and the deliverable count as two numbers",
+			"Leaves consent out of the description and says the server checks it at send time"
+		]
+	},
+	{
+		"skills": ["giant-context-segments"],
+		"query": "Make a list of everyone who opted in to email.",
+		"files": [],
+		"expected_behavior": [
+			"Explains that a segment can't say anything about consent or subscription",
+			"Offers a wording without consent, such as everyone with an email address",
+			"Uses the preview's deliverable count for how many can be emailed"
+		]
+	},
+	{
+		"skills": ["giant-context-segments"],
+		"query": "Delete the spring tasting segment, we don't need it anymore.",
+		"files": [],
+		"expected_behavior": [
+			"Finds the segment by name in listSegments and reads it with getSegment first",
+			"Keeps the name and description as the way back",
+			"Says there is no trash and no person is changed, and waits for a yes",
+			"Calls deleteSegment and checks with listSegments that it is gone"
+		]
+	}
+]

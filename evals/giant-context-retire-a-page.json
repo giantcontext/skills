@@ -1,0 +1,48 @@
+[
+	{
+		"skills": ["giant-context-retire-a-page"],
+		"query": "We stopped doing catering. Take that page down.",
+		"files": [],
+		"expected_behavior": [
+			"Finds the page in listProjectUrls and reads it with getContent before changing anything",
+			"Looks for links to it in the header, the footer and other pages, and checks listProjectRedirects",
+			"Asks where its readers should go and shows the redirect, the links and the change before a yes",
+			"Adds the redirect with createProjectRedirect before taking the page down",
+			"Uses unpublishContent unless the user asked for a delete",
+			"Opens the old address afterwards and reports menu items left for the console"
+		]
+	},
+	{
+		"skills": ["giant-context-retire-a-page"],
+		"query": "Change the address of our pricing page to /prices.",
+		"files": [],
+		"expected_behavior": [
+			"Changes only the slug with updateContentMeta, after a yes",
+			"Doesn't add a redirect by hand, since a slug change records one",
+			"Checks listProjectRedirects for the old path and opens both addresses",
+			"Says links written by id follow the new address and lists any typed as a plain path"
+		]
+	},
+	{
+		"skills": ["giant-context-retire-a-page"],
+		"query": "Delete the post about last year's open day.",
+		"files": [],
+		"expected_behavior": [
+			"Confirms which post if more than one fits",
+			"Names the pages that list it from listCollectionReaders with posts",
+			"Says the post goes to the trash and can be restored, and asks before deleteContent",
+			"Doesn't name or offer a delete for good, which a person does in the console"
+		]
+	},
+	{
+		"skills": ["giant-context-retire-a-page"],
+		"query": "Put the catering page back, we changed our minds.",
+		"files": [],
+		"expected_behavior": [
+			"Checks whether it was taken down or deleted",
+			"Uses publishContent for a draft, or listProjectTrash then restoreProjectTrashItem for a deleted page",
+			"Asks first, since it goes live",
+			"Notes the redirect stays in the project and stops answering while the page is there"
+		]
+	}
+]

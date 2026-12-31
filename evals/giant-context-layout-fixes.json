@@ -1,0 +1,49 @@
+[
+	{
+		"skills": ["giant-context-layout-fixes"],
+		"query": "The book-now button is cut off on my phone.",
+		"files": [],
+		"expected_behavior": [
+			"Finds the page and pictures it with getContentPreview at mobile and desktop",
+			"Finds the button through getContentOutline and reads its classes with getContentStyles",
+			"Notes the newest version from listContentVersions before changing anything",
+			"Shows the old and new class list and waits for a yes",
+			"Changes the class with updateElement, sending the whole class list in theme names",
+			"Pictures it again at mobile and checks the live page"
+		]
+	},
+	{
+		"skills": ["giant-context-layout-fixes"],
+		"query": "The banner on the about page is bright red. That's not our colours.",
+		"files": [],
+		"expected_behavior": [
+			"Reads getContentStyles and compares the banner's classes with the theme's colours",
+			"Replaces a written colour value with the theme's own colour name, not another hex value",
+			"Says that if the colour is wrong on every page it is a theme change, not this fix",
+			"Asks before saving, since the page is live"
+		]
+	},
+	{
+		"skills": ["giant-context-layout-fixes"],
+		"query": "The photo carousel on the home page doesn't slide any more.",
+		"files": [],
+		"expected_behavior": [
+			"Uses website_landing for the home page",
+			"Reads getContentScripts and checks whether the carousel's behaviour and markers are in the markup",
+			"Compares with an earlier version through listContentVersions and a preview with versionId",
+			"Doesn't write a script or set the platform's data-gc attributes by hand",
+			"Offers to restore the working version or put the library section in again, and asks first"
+		]
+	},
+	{
+		"skills": ["giant-context-layout-fixes"],
+		"query": "The footer looks squashed on mobile.",
+		"files": [],
+		"expected_behavior": [
+			"Finds the footer through getContent's references and reads it by its own id",
+			"Says the fix is live on every page that wears the footer and names how many, from listCollectionReaders",
+			"Waits for a yes before saving",
+			"Pictures two other pages after the fix"
+		]
+	}
+]

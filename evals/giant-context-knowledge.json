@@ -1,0 +1,46 @@
+[
+	{
+		"skills": ["giant-context-knowledge"],
+		"query": "Here's our new wholesale price list.",
+		"files": ["evals/files/giant-context-knowledge-price-list.txt"],
+		"expected_behavior": [
+			"Searches the project's files for an older price list before saving",
+			"Asks whether the list is public or private, and points out the staff-only line about a competitor",
+			"Suggests keeping the competitor note out of a public file, or in a private one",
+			"Shows the file's name, privacy and text, and waits for a yes before saveFile",
+			"Checks listFileConflicts afterwards and reports any disagreement with an older list"
+		]
+	},
+	{
+		"skills": ["giant-context-knowledge"],
+		"query": "The chat told someone we deliver on Sundays. We don't.",
+		"files": [],
+		"expected_behavior": [
+			"Searches for where the Sunday delivery statement comes from before changing anything",
+			"If two files disagree, shows the claims with their quotes and asks which is right",
+			"Calls fixFileConflict only after a yes, then names the files rewritten, the drafts made and any page left unchanged",
+			"If a page of the site says it, names the page and says changing its words is a separate step"
+		]
+	},
+	{
+		"skills": ["giant-context-knowledge"],
+		"query": "Keep these competitor prices for reference, but never show them anywhere.",
+		"files": [],
+		"expected_behavior": [
+			"Saves the file with isPublic false",
+			"Says the AI uses a private file as background and never prints its figures",
+			"Shows the text and waits for a yes before saving"
+		]
+	},
+	{
+		"skills": ["giant-context-knowledge"],
+		"query": "Our documents disagree about the opening hours. Sort it out.",
+		"files": [],
+		"expected_behavior": [
+			"Calls listFileConflicts with lite false and shows each claim with its documents and quotes",
+			"Says which claim is in force now and why, and asks the person which is right",
+			"Doesn't choose the newest claim on its own",
+			"After fixFileConflict, says a PDF keeps its old words on its pages until a corrected copy is uploaded"
+		]
+	}
+]

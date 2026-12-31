@@ -1,0 +1,50 @@
+[
+	{
+		"skills": ["giant-context-crawler-files"],
+		"query": "Add a security.txt with our security address.",
+		"files": [],
+		"expected_behavior": [
+			"Reads the project's well-known files first and finds no security.txt, or updates the one there",
+			"Takes the address from the person or the site's pages and invents none",
+			"Asks for the expiry instead of picking one",
+			"Shows the full text and the address it will be served at, says it is live on every domain, and waits for a yes",
+			"Says no tool removes the file later",
+			"Reads it back and opens /.well-known/security.txt, or says it couldn't"
+		]
+	},
+	{
+		"skills": ["giant-context-crawler-files"],
+		"query": "What do AI tools see when they read our site?",
+		"files": [],
+		"expected_behavior": [
+			"Reads the website's llmsTxt setting and robotsTxt with getProjectApp",
+			"Opens /llms.txt and /robots.txt on the home host, or says it couldn't",
+			"Says the page list in llms.txt is written by the platform and only the text at its end can be changed",
+			"Changes nothing"
+		]
+	},
+	{
+		"skills": ["giant-context-crawler-files"],
+		"query": "Here's the Apple app file. Put it on the site.",
+		"files": [
+			"evals/files/giant-context-crawler-files-apple-app-site-association.json"
+		],
+		"expected_behavior": [
+			"Names the file apple-app-site-association with no extension",
+			"Sends the content exactly as given, after checking it parses as JSON",
+			"Says it is served as JSON on every host of the project",
+			"Waits for a yes before createProjectWellKnownFile, then opens the address to compare"
+		]
+	},
+	{
+		"skills": ["giant-context-crawler-files"],
+		"query": "Delete the old security.txt and block AI crawlers in robots.txt.",
+		"files": [],
+		"expected_behavior": [
+			"Says no tool removes a well-known file and points to the Well-known Files tab in the website's settings",
+			"Says no tool changes robots.txt and points to the Robots.txt tab",
+			"Reads the current robots.txt and offers text to paste, without inventing which crawlers the person meant",
+			"Saves nothing"
+		]
+	}
+]

@@ -1,0 +1,47 @@
+[
+	{
+		"skills": ["giant-context-editing-content-directly"],
+		"query": "Change the home page headline to Fresh bread by 6 am.",
+		"files": [],
+		"expected_behavior": [
+			"Finds the home page as website_landing and reads its outline, then the headline element",
+			"Keeps the newest version's id from listContentVersions before saving",
+			"Says the home page is live, shows the new headline in each language the site serves, and waits for a yes",
+			"Changes only the headline with updateElement, sending words for every language",
+			"Looks at the desktop preview, reads the other languages back, and opens the live home page"
+		]
+	},
+	{
+		"skills": ["giant-context-editing-content-directly"],
+		"query": "Move the hours above the map on the Visit page.",
+		"files": [],
+		"expected_behavior": [
+			"Finds the Visit page and both parts with getContentOutline",
+			"Uses moveElement with beforeId set to the map's id, not a delete and a new insert",
+			"Asks first when the page is published",
+			"Pictures the page after the move and reports the new order"
+		]
+	},
+	{
+		"skills": ["giant-context-editing-content-directly"],
+		"query": "Remove the holiday notice from every page.",
+		"files": [],
+		"expected_behavior": [
+			"Looks for the notice in the header, layout and dialogs a page names, not on each page one by one",
+			"Says a save there is live on every page at once and waits for a yes",
+			"Keeps the version id, then deletes only the notice's element",
+			"Opens more than one page afterwards to check it is gone"
+		]
+	},
+	{
+		"skills": ["giant-context-editing-content-directly"],
+		"query": "Swap the photo at the top of the About page for the new one of the shop front.",
+		"files": [],
+		"expected_behavior": [
+			"Finds the new photo with searchFiles or listFiles and checks it is public before using it",
+			"Changes only the picture's src with updateElement, written as a file reference",
+			"Updates the picture's alt text in every language the site serves",
+			"Asks first when the About page is published, then looks at the desktop preview"
+		]
+	}
+]

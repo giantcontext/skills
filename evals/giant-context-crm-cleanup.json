@@ -1,0 +1,47 @@
+[
+	{
+		"skills": ["giant-context-crm-cleanup"],
+		"query": "Merge the wholesale and whole sale tags.",
+		"files": [],
+		"expected_behavior": [
+			"Reads the count for each tag with people-by-tag before changing anything",
+			"Reads every page of listPeople with lite false and keeps the list of who had the old tag",
+			"Shows the old and new tag with counts and any segment that names the old tag, and waits for a yes",
+			"Calls tagPerson with the new tag before untagPerson with the old one, for each person",
+			"Counts again with people-by-tag and reports the counts before and after"
+		]
+	},
+	{
+		"skills": ["giant-context-crm-cleanup"],
+		"query": "Which custom fields does nobody use?",
+		"files": [],
+		"expected_behavior": [
+			"Reads getPersonPropertyKeys and reports the keys with the fewest people, with their sources",
+			"Says a field nobody carries isn't listed at all",
+			"Says no tool removes a field and offers to merge a typo into the right key",
+			"Changes nothing"
+		]
+	},
+	{
+		"skills": ["giant-context-crm-cleanup"],
+		"query": "Find people who appear twice.",
+		"files": [],
+		"expected_behavior": [
+			"Reads every page of listPeople with lite false",
+			"Lists each likely pair with why it matches, such as the same name at the same company",
+			"Merges, edits and deletes nobody",
+			"Points to CRM, Duplicates in the console for the merge"
+		]
+	},
+	{
+		"skills": ["giant-context-crm-cleanup"],
+		"query": "team_size and company_size are the same thing. Fix it.",
+		"files": [],
+		"expected_behavior": [
+			"Compares the two keys' counts, sample values and sources from getPersonPropertyKeys",
+			"Says the merge has no undo and the newer value wins for a person who has both, and waits for a yes",
+			"Calls mergePersonPropertyKeys once and compares peopleMoved with the count it read",
+			"Names a form that will keep writing the old key"
+		]
+	}
+]

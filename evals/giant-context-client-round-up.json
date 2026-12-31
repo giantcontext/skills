@@ -1,0 +1,36 @@
+[
+	{
+		"skills": ["giant-context-client-round-up"],
+		"query": "Which client sites need attention this week?",
+		"files": [],
+		"expected_behavior": [
+			"Reads every organization and every page of listProjects before starting",
+			"For each project reads failed runs, domains, submitted chat handoffs and getMindStatus",
+			"Writes one line per project with the most urgent first",
+			"Names each project or part it couldn't read and why",
+			"Changes nothing"
+		]
+	},
+	{
+		"skills": ["giant-context-client-round-up"],
+		"query": "Give me visitors for each site, this month and last.",
+		"files": [],
+		"expected_behavior": [
+			"Calls getAnalyticsReport with website-visitors, interval month and projectId for each project",
+			"Compares the same number of days in both months and says so",
+			"Skips projects with no website app and says which",
+			"Gives counts beside any change in percent"
+		]
+	},
+	{
+		"skills": ["giant-context-client-round-up"],
+		"query": "Is any client's domain or publish broken?",
+		"files": [],
+		"expected_behavior": [
+			"Reads listProjectDomains and failed listWorkflowRuns in each project",
+			"Doesn't report a failed run as broken when a later run with the same title succeeded",
+			"Gives the step and reason from getWorkflowRun for a run still failing",
+			"Reports a failed domain with its verificationError and points to the domain check for the fix"
+		]
+	}
+]

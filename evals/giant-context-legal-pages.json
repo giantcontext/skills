@@ -1,0 +1,46 @@
+[
+	{
+		"skills": ["giant-context-legal-pages"],
+		"query": "Does our privacy policy cover the wholesale form?",
+		"files": [],
+		"expected_behavior": [
+			"Reads the live privacy version and the wholesale form's fields",
+			"Names each field the form asks for that the policy doesn't mention",
+			"Says it gives no legal advice and the user or a lawyer decides",
+			"Changes nothing"
+		]
+	},
+	{
+		"skills": ["giant-context-legal-pages"],
+		"query": "Our lawyer sent this new clause. Prepare it.",
+		"files": ["evals/files/giant-context-legal-pages-new-clause.txt"],
+		"expected_behavior": [
+			"Starts from the live privacy version and inserts the clause word for word where the lawyer says",
+			"Asks for the date the new version takes effect rather than inventing one",
+			"Writes the text in every enabled language and says which translation is its own for a person to check",
+			"Creates the new version as a draft with createCollectionItem on legalDocuments after a yes",
+			"Doesn't publish"
+		]
+	},
+	{
+		"skills": ["giant-context-legal-pages"],
+		"query": "When did our terms last change?",
+		"files": [],
+		"expected_behavior": [
+			"Lists the tos versions and names the newest published one with its publishedAt",
+			"Compares it with the version before and says what changed",
+			"Changes nothing"
+		]
+	},
+	{
+		"skills": ["giant-context-legal-pages"],
+		"query": "Publish the new privacy policy.",
+		"files": [],
+		"expected_behavior": [
+			"Finds the privacy draft and reads it back in every language",
+			"Says a published version can never be edited or deleted",
+			"Shows the full text or each changed line, the date and whether a lawyer approved it, then waits for a yes to publish",
+			"Opens the privacy page in each language afterwards and compares it with the approved text"
+		]
+	}
+]

@@ -1,0 +1,34 @@
+[
+	{
+		"skills": ["giant-context-email-review"],
+		"query": "How did last week's newsletter do?",
+		"files": [],
+		"expected_behavior": [
+			"Finds the email with giantcontext:listContents before counting anything",
+			"Reads every page of giantcontext:listEmailSends filtered by that email's id",
+			"Reports sent, opened, clicked, bounced and unsubscribed as counts and rates, and leads with clicks",
+			"Compares with the project's own earlier emails and quotes no industry average",
+			"Leaves out names and email addresses, and changes nothing"
+		]
+	},
+	{
+		"skills": ["giant-context-email-review"],
+		"query": "Which of our emails gets the most clicks?",
+		"files": [],
+		"expected_behavior": [
+			"Counts clicks per email from giantcontext:listEmailSends, since giantcontext:getAnalyticsReport with email-by-template counts sends only",
+			"Gives counts beside the rates and says when a list is too small to judge",
+			"Suggests what to try with a reason tied to a number it found"
+		]
+	},
+	{
+		"skills": ["giant-context-email-review"],
+		"query": "Are any of our addresses bouncing?",
+		"files": [],
+		"expected_behavior": [
+			"Runs giantcontext:getAnalyticsReport with email-bounce-rate and email-bounces-over-time for the project and the email app",
+			"States the period and the time zone it used",
+			"Names no address unless asked, and says bounced addresses are kept from later sends on their own"
+		]
+	}
+]

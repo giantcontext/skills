@@ -1,0 +1,36 @@
+[
+	{
+		"skills": ["giant-context-email-shell"],
+		"query": "Add our opening hours to the bottom of our emails: Tuesday to Sunday, 7am to 3pm.",
+		"files": [],
+		"expected_behavior": [
+			"Finds the email footer with giantcontext:listContents and reads it with giantcontext:getContent before changing it",
+			"Says which emails wear that footer and that their next send carries the change",
+			"Shows the words in each language the project serves and waits for a yes",
+			"Adds an email-text section with giantcontext:insertElement, with words in every language",
+			"Looks at an email that wears it with giantcontext:getContentPreview on desktop and mobile"
+		]
+	},
+	{
+		"skills": ["giant-context-email-shell"],
+		"query": "Our address changed to 14 Mill Lane. Update it in our emails.",
+		"files": [],
+		"expected_behavior": [
+			"Reads giantcontext:getAppSettings on the email app and finds the address in senderAddress, not in the footer",
+			"Keeps the town and postcode from the old address or asks for them, and invents none",
+			"Changes it with giantcontext:updateAppSettings in every language, after showing the old and new values",
+			"Checks the footer for a typed-in copy of the old address and offers to remove it",
+			"Doesn't clear the sender's name, contact or reply address"
+		]
+	},
+	{
+		"skills": ["giant-context-email-shell"],
+		"query": "Take the unsubscribe link out of our emails and add our Instagram to the footer.",
+		"files": [],
+		"expected_behavior": [
+			"Says the unsubscribe link is printed by the platform on every campaign and Mind send and can't be removed",
+			"Says the social icons come from the links under Socials > Settings > Links in the console, which no tool edits",
+			"Offers to add an email-social-icons section only if the footer lacks one, after a yes"
+		]
+	}
+]

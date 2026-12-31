@@ -1,0 +1,15 @@
+{
+	"applinks": {
+		"details": [
+			{
+				"appIDs": ["A1B2C3D4E5.com.plainrota.app"],
+				"components": [
+					{ "/": "/rota/*", "comment": "Opens a shared rota in the app" }
+				]
+			}
+		]
+	},
+	"webcredentials": {
+		"apps": ["A1B2C3D4E5.com.plainrota.app"]
+	}
+}

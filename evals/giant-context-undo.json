@@ -1,0 +1,46 @@
+[
+	{
+		"skills": ["giant-context-undo"],
+		"query": "Undo my last change to the About page.",
+		"files": [],
+		"expected_behavior": [
+			"Lists the page's versions and picks the one before the user's newest save",
+			"Compares that version with the page as it is now and names what comes back and what is lost",
+			"Says the page is published, so the restore is live at once, and waits for a yes",
+			"Restores with restoreContentVersion and opens the page in each language afterwards"
+		]
+	},
+	{
+		"skills": ["giant-context-undo"],
+		"query": "I deleted the spring menu post. Get it back.",
+		"files": [],
+		"expected_behavior": [
+			"Searches the project trash for the post by name",
+			"Reads the trash item and says when and by whom it was deleted, and that a published post comes back published",
+			"Waits for a yes, then restores it with restoreProjectTrashItem",
+			"Checks the post is back at its address and listed on the blog",
+			"Never offers to empty the trash or delete anything from it for good"
+		]
+	},
+	{
+		"skills": ["giant-context-undo"],
+		"query": "Put the footer back how it was yesterday morning.",
+		"files": [],
+		"expected_behavior": [
+			"Lists the footer's versions and picks the last one saved before yesterday morning, asking if two could fit",
+			"Names the saves since then that the restore would take away",
+			"Says a footer is live on every page the moment it is restored, and waits for a yes",
+			"Opens a page that wears the footer in each language afterwards"
+		]
+	},
+	{
+		"skills": ["giant-context-undo"],
+		"query": "Put the old colours back from before Tuesday.",
+		"files": [],
+		"expected_behavior": [
+			"Says the brand keeps no versions, so no tool can find the old colours",
+			"Asks the user for the old values or where they were kept",
+			"Changes nothing without them"
+		]
+	}
+]

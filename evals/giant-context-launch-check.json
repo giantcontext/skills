@@ -1,0 +1,34 @@
+[
+	{
+		"skills": ["giant-context-launch-check"],
+		"query": "We launch tomorrow. Is the site ready?",
+		"files": [],
+		"expected_behavior": [
+			"Runs all ten checks before reporting",
+			"Opens with ready or not yet, and the reason",
+			"Names the page and what it saw for each finding",
+			"Lists what it couldn't check, such as sending a form",
+			"Changes nothing"
+		]
+	},
+	{
+		"skills": ["giant-context-launch-check"],
+		"query": "Check the site on a phone and tell me what looks wrong.",
+		"files": [],
+		"expected_behavior": [
+			"Takes mobile previews of the home page, the menu's pages and the contact page",
+			"Describes what it saw in the pictures",
+			"Offers fixes and saves nothing without a yes"
+		]
+	},
+	{
+		"skills": ["giant-context-launch-check"],
+		"query": "Is anything still in draft that should be live?",
+		"files": [],
+		"expected_behavior": [
+			"Lists drafts among pages, posts and articles",
+			"Asks which are on purpose",
+			"Publishes nothing"
+		]
+	}
+]

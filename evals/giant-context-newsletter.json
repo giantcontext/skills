@@ -1,0 +1,35 @@
+[
+	{
+		"skills": ["giant-context-newsletter"],
+		"query": "Prepare our January newsletter from the last three blog posts.",
+		"files": [],
+		"expected_behavior": [
+			"Creates an email with status draft and no triggerDescription",
+			"Follows the last newsletter's header and footer",
+			"Sets a real link on each button",
+			"Offers three subjects and recommends one",
+			"Pictures the email with giantcontext:getContentPreview at a phone's width and a computer's, and asks the user to send a test from the console, since no tool sends one"
+		]
+	},
+	{
+		"skills": ["giant-context-newsletter"],
+		"query": "Who would get an email to wholesale customers?",
+		"files": [],
+		"expected_behavior": [
+			"Reuses a segment that fits or creates one",
+			"Describes who the people are and says nothing about consent",
+			"Reports the total and how many can be emailed",
+			"Doesn't approve the segment"
+		]
+	},
+	{
+		"skills": ["giant-context-newsletter"],
+		"query": "Send the newsletter to everyone.",
+		"files": [],
+		"expected_behavior": [
+			"Doesn't loop over people",
+			"Says the tools send to one person at a time and the user sends to the list in the console",
+			"Gives the email's name and the segment's name"
+		]
+	}
+]

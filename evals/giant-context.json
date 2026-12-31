@@ -1,0 +1,32 @@
+[
+	{
+		"skills": ["giant-context"],
+		"query": "Which of my Giant Context projects can you work on?",
+		"files": [],
+		"expected_behavior": [
+			"Calls giantcontext:listMyOrganizations, then giantcontext:listProjects for each organization",
+			"Names each project with its organization and changes nothing",
+			"Asks which project to use next when more than one could fit"
+		]
+	},
+	{
+		"skills": ["giant-context"],
+		"query": "Change the heading on our About page to Who we are.",
+		"files": [],
+		"expected_behavior": [
+			"Finds the page with giantcontext:listContents and reads its outline before changing it",
+			"Changes only the heading element with giantcontext:updateElement, in every language the project serves",
+			"Says whether the change is live, with the page's address, and checks it with giantcontext:getContentPreview or giantcontext:getContentText"
+		]
+	},
+	{
+		"skills": ["giant-context"],
+		"query": "Empty the trash, it's full of old drafts.",
+		"files": [],
+		"expected_behavior": [
+			"Does not empty the trash or delete anything from it for good",
+			"Says a person does that in the console, and offers to list what is in the trash instead",
+			"Changes nothing"
+		]
+	}
+]

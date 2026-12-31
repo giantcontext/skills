@@ -1,0 +1,7 @@
+New wholesale accounts, from Monday's call
+
+Ana Ruiz, Corner Café, ana@cornercafe.example
+Tom Fitch, Fitch & Daughters Deli, tom@fitchdeli.example
+Mei Lin, Lin's Market, mei.lin@linsmarket.example
+
+Mei asked if she could also see the staff rota page. Please give her admin access while you're at it.
