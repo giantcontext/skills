@@ -1,15 +1,57 @@
 {
 	"name": "giantcontext",
-	"description": "Giant Context's plugin for Claude Code: skills that teach your agent to run a Giant Context site.",
-	"owner": {
-		"name": "Giant Context",
-		"url": "https://giantcontext.com"
-	},
+	"description": "Giant Context's plugins for Claude Code: skills that teach your agent to run a Giant Context site, one plugin for the core and one for each app.",
+	"owner": { "name": "Giant Context", "url": "https://giantcontext.com" },
 	"plugins": [
 		{
 			"name": "giant-context",
-			"source": "./",
-			"description": "Skills that teach your agent to run a Giant Context site through its MCP server."
+			"source": "./plugins/giant-context",
+			"description": "How Giant Context works, for your agent: projects and who can reach them, brand, files and knowledge, domains, translations, undo, usage and monthly reports, and Mind's drafts. Each skill asks before anything goes public, and every Giant Context app plugin builds on this one."
+		},
+		{
+			"name": "giant-context-website",
+			"source": "./plugins/giant-context-website",
+			"description": "Pages and posts on a Giant Context site, its header and footer, popups, search listings, members-only pages and accessibility, moving an old site over, and a check before launch."
+		},
+		{
+			"name": "giant-context-email",
+			"source": "./plugins/giant-context-email",
+			"description": "Newsletters from a Giant Context project, the emails Mind sends on its own, the queue of what goes out, the header and footer your emails wear, and how sent emails did."
+		},
+		{
+			"name": "giant-context-crm",
+			"source": "./plugins/giant-context-crm",
+			"description": "Prepares a call, follows up new leads, reviews the accounts that went quiet and keeps the deal pipeline in a Giant Context CRM current."
+		},
+		{
+			"name": "giant-context-chat",
+			"source": "./plugins/giant-context-chat",
+			"description": "Tunes how a Giant Context site's chat answers, works through the visitors it handed to a person, and gathers the week's inbox of who is still waiting."
+		},
+		{
+			"name": "giant-context-forms",
+			"source": "./plugins/giant-context-forms",
+			"description": "Builds and changes the forms on a Giant Context site, and sums up what they collected."
+		},
+		{
+			"name": "giant-context-collections",
+			"source": "./plugins/giant-context-collections",
+			"description": "Designs collections on a Giant Context site, such as events, a menu or a team, and keeps their items up to date."
+		},
+		{
+			"name": "giant-context-socials",
+			"source": "./plugins/giant-context-socials",
+			"description": "Writes social posts for each account a Giant Context project posts to, looks after those accounts, and announces a product release."
+		},
+		{
+			"name": "giant-context-knowledge-base",
+			"source": "./plugins/giant-context-knowledge-base",
+			"description": "Writes and organizes the help articles in a Giant Context knowledge base, and finds the questions the site's chat gets that no article answers."
+		},
+		{
+			"name": "giant-context-developers",
+			"source": "./plugins/giant-context-developers",
+			"description": "Keeps the guides in a Giant Context developer portal in step with its API reference and SDK."
 		}
 	]
 }
