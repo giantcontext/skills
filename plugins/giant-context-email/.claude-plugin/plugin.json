@@ -1,0 +1,15 @@
+{
+	"name": "giant-context-email",
+	"displayName": "Giant Context Email",
+	"description": "Newsletters from a Giant Context project, the emails Mind sends on its own, the queue of what goes out, the header and footer your emails wear, and how sent emails did.",
+	"author": { "name": "Giant Context", "url": "https://giantcontext.com" },
+	"homepage": "https://giantcontext.com",
+	"repository": "https://github.com/giantcontext/skills",
+	"license": "MIT",
+	"icon": "./.claude-plugin/icon.png",
+	"documentationUrl": "https://giantcontext.com/en/kb/integrations/connecting-ai-agents-to-your-project",
+	"supportUrl": "https://giantcontext.com/en/contact",
+	"privacyPolicyUrl": "https://giantcontext.com/en/privacy",
+	"termsOfServiceUrl": "https://giantcontext.com/en/terms",
+	"keywords": ["giant-context", "email", "newsletter", "marketing"]
+}
