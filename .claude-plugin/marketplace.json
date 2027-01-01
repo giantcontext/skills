@@ -1,0 +1,15 @@
+{
+	"name": "giantcontext",
+	"description": "Giant Context's plugin for Claude Code: skills that teach your agent to run a Giant Context site.",
+	"owner": {
+		"name": "Giant Context",
+		"url": "https://giantcontext.com"
+	},
+	"plugins": [
+		{
+			"name": "giant-context",
+			"source": "./",
+			"description": "Skills that teach your agent to run a Giant Context site through its MCP server."
+		}
+	]
+}

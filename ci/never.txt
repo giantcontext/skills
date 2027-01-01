@@ -1,4 +1,0 @@
-emptyFileTrash
-emptyProjectTrash
-permanentDeleteFileTrashItem
-permanentDeleteProjectTrashItem

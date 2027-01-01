@@ -89,47 +89,32 @@ If you already connected it under another name, keep it. Each skill tells your a
 
 ## Install
 
-Start with a few skills, not all of them. Claude Code lists only as many skills as fit in a share of its context, so with every skill installed it can miss the one a request needs. Start with `giant-context`, which knows how the whole platform works, and the skills for the jobs you do most. The seven below cover most first weeks; add another when you ask for something they don't cover.
+In Claude Code, add this repository as a plugin marketplace and install the plugin, which brings every skill:
 
-For Claude Code:
-
-```bash
-git clone https://github.com/giantcontext/skills.git giantcontext-skills
-
-# For all your projects on this computer: the main skill and a starter few
-mkdir -p ~/.claude/skills
-for skill in giant-context giant-context-pages giant-context-editing-content-directly \
-  giant-context-collections giant-context-newsletter giant-context-lead-follow-up \
-  giant-context-monthly-report; do
-  cp -r "giantcontext-skills/skills/$skill" ~/.claude/skills/
-done
-
-# Or one skill for one repository, so your team gets it too
-mkdir -p .claude/skills
-cp -r giantcontext-skills/skills/giant-context-pages .claude/skills/
+```
+/plugin marketplace add giantcontext/skills
+/plugin install giant-context@giantcontext
 ```
 
-For another agent, use the skills folder its documentation names. Copy the whole folder of a skill, since some have a `reference` folder beside `SKILL.md`.
+Claude Code lists only as many skill descriptions as fit in a share of its context. With every skill installed and a smaller context window, it keeps each skill's name and drops the descriptions of the ones you use least, so it can miss the one a request needs. To install a few instead, copy each skill's whole folder from `skills/` into your agent's skills folder: `~/.claude/skills` for Claude Code, or `.claude/skills` in a repository so your team gets it too. Some skills keep a `reference` folder beside `SKILL.md`, which is why the whole folder goes.
+
+Start with `giant-context`, which knows how the whole platform works, and the skills for the jobs you do most. These six cover most first weeks: `giant-context-pages`, `giant-context-editing-content-directly`, `giant-context-collections`, `giant-context-newsletter`, `giant-context-lead-follow-up` and `giant-context-monthly-report`. Add another when you ask for something they don't cover.
+
+For another agent, use the skills folder its documentation names.
 
 ## Use a skill
 
-Ask in your own words. Your agent picks the skill when the request fits. In Claude Code you can also call it by name:
+Ask in your own words. Your agent picks the skill when the request fits. In Claude Code you can also call it by name, after the plugin's name when it came with the plugin:
 
 ```
-/giant-context-collections change the price of the lemon stars to $5
+/giant-context:giant-context-collections change the price of the lemon stars to $5
 ```
+
+A skill you copied is called without the plugin's name, as `/giant-context-collections`.
 
 Your agent shows you a change and waits for your yes before it goes public. Some things have no undo, such as a social post or a note in the CRM, and the skill says so first.
 
-## Test tasks and the check
-
-`evals/` holds at least three test tasks per skill, each with what a good run does. Try them on a test project, never on a live one. Then run the check:
-
-```bash
-python3 ci/check_skills.py
-```
-
-It reads the server's tools from `ci/tools.txt`, the ones that need a yes first from `ci/ask-before.txt`, and the ones no skill may name from `ci/never.txt`. All three are written from the server itself on each release.
+## Changes
 
 This repository is published from Giant Context's own source, so a change made here is replaced on the next release. Open an issue for a skill that misses a step or one you would like to have.
 
