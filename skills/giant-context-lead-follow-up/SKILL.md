@@ -76,6 +76,6 @@ Give the user the drafts with each person's address. No tool here sends a one-of
 - How many entries you read per form, and the dates.
 - Who to answer first, with the drafts.
 - What you changed in the CRM.
-- What needs the console: links to companies, corrections to a name or a phone number, deals and reminders.
+- What needs the console: links to companies, corrections to a name or a phone number, and reminders.
 
 `giantcontext:getFormBlockedSubmissions` counts what the spam check stopped. If the number jumped, mention it, since a real person may be among them.

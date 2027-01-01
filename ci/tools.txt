@@ -12,6 +12,7 @@ createCollection
 createCollectionItem
 createContent
 createCrmCompany
+createCrmDeal
 createDevelopersDocCategory
 createEmailSend
 createPerson
@@ -105,6 +106,7 @@ listCrmCompanies
 listCrmCompanyActivities
 listCrmCompanyContacts
 listCrmCompanyTimeline
+listCrmDeals
 listDevelopersApiGroups
 listDevelopersDocCategories
 listDevelopersSdkMethods
@@ -182,6 +184,7 @@ updateCollection
 updateCollectionItem
 updateContent
 updateContentMeta
+updateCrmDeal
 updateDevelopersDocCategoryMeta
 updateElement
 updateEmailSend

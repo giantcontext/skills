@@ -7,7 +7,7 @@
 			"Finds her with listPeople and asks which one if two fit",
 			"Reads her record, timeline, the notes on her and her email timeline",
 			"Gives each fact its date and where it came from",
-			"Says the CRM holds no deals, tasks or meetings where that matters",
+			"Reads her deals with listCrmDeals filtered by personId, and says the CRM holds no tasks or meetings where that matters",
 			"Changes nothing"
 		]
 	},

@@ -5,6 +5,7 @@ approveSegment
 createCollectionItem
 createContent
 createCrmCompany
+createCrmDeal
 createEmailSend
 createPerson
 createProjectRedirect

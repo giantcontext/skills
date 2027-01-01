@@ -65,7 +65,7 @@ Show the item, what the decision does and what it spends, then wait for a yes. O
 - `giantcontext:scheduleDraftAccept`: the time, with its time zone, and what goes live then.
 - `giantcontext:deleteDraft`: it is gone for good.
 
-Dismissing and rejecting spend nothing. A dismissal also changes what Mind offers later, so before dismissing several, show the list you matched.
+Dismissing and rejecting spend nothing. A dismissal also changes what Mind offers later, and a rejection's reason changes how it writes, so before dismissing several, show the list you matched.
 
 ## Decide on ideas
 
@@ -83,7 +83,7 @@ What happens after an approval depends on the project's settings. Mind may go on
 
 - `giantcontext:acceptDraft`. Send `action: "publish"` only when the person asked to publish. Without it, a new page or post stays a draft.
 - `giantcontext:scheduleDraftAccept` with `at`, a time with its time zone. A scheduled accept doesn't publish, so a new page lands as a draft. `giantcontext:cancelDraftAccept` takes a schedule off; a `404` means there was none.
-- `giantcontext:rejectDraft` with `reason` throws away what it staged. For a journey, its planned emails are cancelled.
+- `giantcontext:rejectDraft` with `reason`, in the person's words, throws away what it staged. Mind's next drafts for the project read the reason. For a journey, its planned emails are cancelled.
 - `giantcontext:cancelDraft` stops a draft still `pending`.
 - `giantcontext:deleteDraft` removes a rejected, failed or cancelled draft for good.
 
