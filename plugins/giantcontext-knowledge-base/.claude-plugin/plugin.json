@@ -1,6 +1,6 @@
 {
 	"name": "giantcontext-knowledge-base",
-	"version": "2027.1.288",
+	"version": "2027.1.289",
 	"displayName": "Giant Context Knowledge Base",
 	"description": "Writes and organizes the help articles in a Giant Context knowledge base, and finds the questions the site's chat gets that no article answers.",
 	"author": { "name": "Giant Context", "url": "https://giantcontext.com" },

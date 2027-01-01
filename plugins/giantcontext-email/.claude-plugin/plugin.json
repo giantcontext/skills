@@ -1,6 +1,6 @@
 {
 	"name": "giantcontext-email",
-	"version": "2027.1.288",
+	"version": "2027.1.289",
 	"displayName": "Giant Context Email",
 	"description": "Newsletters from a Giant Context project, the emails Mind sends on its own, the queue of what goes out, the header and footer your emails wear, and how sent emails did.",
 	"author": { "name": "Giant Context", "url": "https://giantcontext.com" },

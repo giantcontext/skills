@@ -2,7 +2,7 @@
 
 Writes social posts for each account a Giant Context project posts to, looks after those accounts, and announces a product release.
 
-Install it beside the [Giant Context](https://github.com/giantcontext/skills/tree/main/plugins/giantcontext) plugin, which knows how the platform works.
+It works beside the [Giant Context](https://github.com/giantcontext/skills/tree/main/plugins/giantcontext) plugin, which knows how the platform works.
 
 ## Skills
 
@@ -12,15 +12,9 @@ Install it beside the [Giant Context](https://github.com/giantcontext/skills/tre
 | [giantcontext-social-accounts](skills/giantcontext-social-accounts/SKILL.md) | Reviews the social accounts a Giant Context project posts to, such as which are connected, paused or about to lapse, and renames, pauses, resumes or changes the voice of one. | “Stop posting to Discord for now.” |
 | [giantcontext-social-posts](skills/giantcontext-social-posts/SKILL.md) | Writes and sends social posts that share a page, blog post, event or announcement from a Giant Context project, worded for each connected account, now or at a set time. | “Share our new blog post on LinkedIn and Bluesky.” |
 
-## Install
+## Connecting
 
-Its skills use the Giant Context MCP server that the [Giant Context](https://github.com/giantcontext/skills/tree/main/plugins/giantcontext) plugin declares, so install both. In Claude Code:
-
-```
-/plugin marketplace add giantcontext/skills
-/plugin install giantcontext@giantcontext
-/plugin install giantcontext-socials@giantcontext
-```
+Its skills use the Giant Context MCP server that the [Giant Context](https://github.com/giantcontext/skills/tree/main/plugins/giantcontext) plugin declares, so they need that plugin too.
 
 [giantcontext/skills](https://github.com/giantcontext/skills) lists every Giant Context plugin and its skills.
 

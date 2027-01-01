@@ -2,7 +2,7 @@
 
 Keeps the guides in a Giant Context developer portal in step with its API reference and SDK.
 
-Install it beside the [Giant Context](https://github.com/giantcontext/skills/tree/main/plugins/giantcontext) plugin, which knows how the platform works.
+It works beside the [Giant Context](https://github.com/giantcontext/skills/tree/main/plugins/giantcontext) plugin, which knows how the platform works.
 
 ## Skills
 
@@ -10,15 +10,9 @@ Install it beside the [Giant Context](https://github.com/giantcontext/skills/tre
 | --- | --- | --- |
 | [giantcontext-developer-docs](skills/giantcontext-developer-docs/SKILL.md) | Keeps the hand-written guides in a Giant Context developer portal in step with the synced API reference and SDK, writes new guides and quickstarts, and organizes the guides' categories. | “Which guides mention methods we removed?” |
 
-## Install
+## Connecting
 
-Its skills use the Giant Context MCP server that the [Giant Context](https://github.com/giantcontext/skills/tree/main/plugins/giantcontext) plugin declares, so install both. In Claude Code:
-
-```
-/plugin marketplace add giantcontext/skills
-/plugin install giantcontext@giantcontext
-/plugin install giantcontext-developers@giantcontext
-```
+Its skills use the Giant Context MCP server that the [Giant Context](https://github.com/giantcontext/skills/tree/main/plugins/giantcontext) plugin declares, so they need that plugin too.
 
 [giantcontext/skills](https://github.com/giantcontext/skills) lists every Giant Context plugin and its skills.
 

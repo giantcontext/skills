@@ -21,7 +21,7 @@ Each row is a `dimension` for `giantcontext:getAnalyticsReport` unless it names 
 | Popular pages | `website-pages`, `limit: 20` | Rows of `value` and `count`. One page can appear under more than one address, such as with and without its language, so add those up for one page |
 | Where visitors came from | `website-referrers` | The site's own address shows up here. Leave it and `localhost` out |
 | Countries and devices | `website-countries`, `website-devices` | Mention only if it changes what to do |
-| Addresses that don't exist | `website-404-paths` | Mostly bots trying addresses such as `/.env` and `/wp-login.php`. Keep those that look like a page the site had or links to |
+| Addresses that don't exist | `website-404-paths` | Mostly bots trying addresses such as `/wp-login.php` and hidden files whose names start with a dot. Keep those that look like a page the site had or links to |
 
 ## Leads
 

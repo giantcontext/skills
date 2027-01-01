@@ -126,7 +126,7 @@ For each page you moved or the import made:
 4. `giantcontext:getContent` for `locales`, and read each other language. The server may have translated words the old site never had in that language.
 5. After a publish, open the new address, and open the old address on the project's domain to see the redirect land. If you can't open the site, say so.
 
-A week after the switch, `giantcontext:getAnalyticsReport` with `dimension: "website-404-paths"` and `projectId` lists addresses that found nothing. Leave out the ones bots try, such as `/wp-login.php` and `/.env`. A path the old site had needs a redirect.
+A week after the switch, `giantcontext:getAnalyticsReport` with `dimension: "website-404-paths"` and `projectId` lists addresses that found nothing. Leave out the ones bots try, such as `/wp-login.php` and hidden files whose names start with a dot. A path the old site had needs a redirect.
 
 ## Report
 

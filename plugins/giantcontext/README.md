@@ -1,8 +1,8 @@
 # Giant Context
 
-How Giant Context works, for your agent: projects and who can reach them, brand, files and knowledge, domains, translations, undo, usage and monthly reports, and Mind's drafts. Each skill asks before anything goes public. Install it beside any Giant Context app plugin.
+How Giant Context works, for your agent: projects and who can reach them, brand, files and knowledge, domains, translations, undo, usage and monthly reports, and Mind's drafts. Each skill asks before anything goes public. Every Giant Context app plugin works beside it.
 
-It knows how the platform works, so install it beside any Giant Context app plugin.
+It knows how the platform works, and every Giant Context app plugin works beside it.
 
 ## Skills
 
@@ -33,14 +33,9 @@ It knows how the platform works, so install it beside any Giant Context app plug
 | [giantcontext-usage](skills/giantcontext-usage/SKILL.md) | Shows what a Giant Context organization's balance went to over a period, by project and by kind of work such as content generation, Mind, translation and chat, and explains a jump in usage. | “What did we spend last month, and on what?” |
 | [giantcontext-whats-changed](skills/giantcontext-whats-changed/SKILL.md) | Reports what changed in a Giant Context project over a period and who changed it, covering saves to pages, posts, emails and the site's header and footer, publishes, deletes, accepted drafts and failed runs, and changes nothing. | “What changed on the site this week?” |
 
-## Install
+## Connecting
 
-Installing it connects your agent to the Giant Context MCP server, and you sign in through your browser the first time a skill uses it. In Claude Code:
-
-```
-/plugin marketplace add giantcontext/skills
-/plugin install giantcontext@giantcontext
-```
+It connects your agent to the Giant Context MCP server, and you sign in through your browser the first time a skill uses it.
 
 [giantcontext/skills](https://github.com/giantcontext/skills) lists every Giant Context plugin and its skills.
 

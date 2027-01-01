@@ -2,7 +2,7 @@
 
 Writes and organizes the help articles in a Giant Context knowledge base, and finds the questions the site's chat gets that no article answers.
 
-Install it beside the [Giant Context](https://github.com/giantcontext/skills/tree/main/plugins/giantcontext) plugin, which knows how the platform works.
+It works beside the [Giant Context](https://github.com/giantcontext/skills/tree/main/plugins/giantcontext) plugin, which knows how the platform works.
 
 ## Skills
 
@@ -11,15 +11,9 @@ Install it beside the [Giant Context](https://github.com/giantcontext/skills/tre
 | [giantcontext-chat-to-articles](skills/giantcontext-chat-to-articles/SKILL.md) | Finds the questions visitors ask a Giant Context site's chat that the help articles answer badly or not at all, and drafts the missing articles. | “What did people ask our chat this month that we have no article for?” |
 | [giantcontext-help-center](skills/giantcontext-help-center/SKILL.md) | Writes, updates and organizes the help articles in a Giant Context knowledge base, from notes, support mail or a product or policy change, and files them in categories. | “Write a help article on how pickup orders work.” |
 
-## Install
+## Connecting
 
-Its skills use the Giant Context MCP server that the [Giant Context](https://github.com/giantcontext/skills/tree/main/plugins/giantcontext) plugin declares, so install both. In Claude Code:
-
-```
-/plugin marketplace add giantcontext/skills
-/plugin install giantcontext@giantcontext
-/plugin install giantcontext-knowledge-base@giantcontext
-```
+Its skills use the Giant Context MCP server that the [Giant Context](https://github.com/giantcontext/skills/tree/main/plugins/giantcontext) plugin declares, so they need that plugin too.
 
 [giantcontext/skills](https://github.com/giantcontext/skills) lists every Giant Context plugin and its skills.
 

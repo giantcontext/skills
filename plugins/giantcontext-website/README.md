@@ -2,7 +2,7 @@
 
 Pages and posts on a Giant Context site, its header and footer, popups, search listings, members-only pages and accessibility, moving an old site over, and a check before launch.
 
-Install it beside the [Giant Context](https://github.com/giantcontext/skills/tree/main/plugins/giantcontext) plugin, which knows how the platform works.
+It works beside the [Giant Context](https://github.com/giantcontext/skills/tree/main/plugins/giantcontext) plugin, which knows how the platform works.
 
 ## Skills
 
@@ -22,15 +22,9 @@ Install it beside the [Giant Context](https://github.com/giantcontext/skills/tre
 | [giantcontext-search-listings](skills/giantcontext-search-listings/SKILL.md) | Writes and fixes the search titles, descriptions and share cards of the pages, posts and articles on a live Giant Context site, and asks search engines to read them again. | “Which of our pages have no Google description?” |
 | [giantcontext-site-shell](skills/giantcontext-site-shell/SKILL.md) | Changes the header and footer that every page of a Giant Context site wears, such as the menu links, the header button, the footer links, the contact lines and small print, or a notice bar above the menu. | “Add Wholesale to the menu after About.” |
 
-## Install
+## Connecting
 
-Its skills use the Giant Context MCP server that the [Giant Context](https://github.com/giantcontext/skills/tree/main/plugins/giantcontext) plugin declares, so install both. In Claude Code:
-
-```
-/plugin marketplace add giantcontext/skills
-/plugin install giantcontext@giantcontext
-/plugin install giantcontext-website@giantcontext
-```
+Its skills use the Giant Context MCP server that the [Giant Context](https://github.com/giantcontext/skills/tree/main/plugins/giantcontext) plugin declares, so they need that plugin too.
 
 [giantcontext/skills](https://github.com/giantcontext/skills) lists every Giant Context plugin and its skills.
 

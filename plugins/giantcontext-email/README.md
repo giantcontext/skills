@@ -2,7 +2,7 @@
 
 Newsletters from a Giant Context project, the emails Mind sends on its own, the queue of what goes out, the header and footer your emails wear, and how sent emails did.
 
-Install it beside the [Giant Context](https://github.com/giantcontext/skills/tree/main/plugins/giantcontext) plugin, which knows how the platform works.
+It works beside the [Giant Context](https://github.com/giantcontext/skills/tree/main/plugins/giantcontext) plugin, which knows how the platform works.
 
 ## Skills
 
@@ -14,15 +14,9 @@ Install it beside the [Giant Context](https://github.com/giantcontext/skills/tre
 | [giantcontext-mind-emails](skills/giantcontext-mind-emails/SKILL.md) | Writes the emails a Giant Context project's Mind sends on its own when the moment fits, such as a welcome, a note of thanks or a check-in, each with a trigger description that says when it fits, and changes or stops one. | “Write a welcome email for new wholesale customers.” |
 | [giantcontext-newsletter](skills/giantcontext-newsletter/SKILL.md) | Prepares a newsletter in a Giant Context project from recent posts, news or notes, with its subject, preheader and audience, ready for a person to review. | “Prepare our January newsletter from the last three blog posts.” |
 
-## Install
+## Connecting
 
-Its skills use the Giant Context MCP server that the [Giant Context](https://github.com/giantcontext/skills/tree/main/plugins/giantcontext) plugin declares, so install both. In Claude Code:
-
-```
-/plugin marketplace add giantcontext/skills
-/plugin install giantcontext@giantcontext
-/plugin install giantcontext-email@giantcontext
-```
+Its skills use the Giant Context MCP server that the [Giant Context](https://github.com/giantcontext/skills/tree/main/plugins/giantcontext) plugin declares, so they need that plugin too.
 
 [giantcontext/skills](https://github.com/giantcontext/skills) lists every Giant Context plugin and its skills.
 

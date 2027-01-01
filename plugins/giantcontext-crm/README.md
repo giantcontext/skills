@@ -2,7 +2,7 @@
 
 Prepares a call, follows up new leads, reviews the accounts that went quiet and keeps the deal pipeline in a Giant Context CRM current.
 
-Install it beside the [Giant Context](https://github.com/giantcontext/skills/tree/main/plugins/giantcontext) plugin, which knows how the platform works.
+It works beside the [Giant Context](https://github.com/giantcontext/skills/tree/main/plugins/giantcontext) plugin, which knows how the platform works.
 
 ## Skills
 
@@ -13,15 +13,9 @@ Install it beside the [Giant Context](https://github.com/giantcontext/skills/tre
 | [giantcontext-deal-pipeline](skills/giantcontext-deal-pipeline/SKILL.md) | Reviews the deal pipeline in a Giant Context CRM, showing what is open in each stage and what was won and lost over a span, and adds a deal, moves it to another stage, or marks it won, lost or open again. | “What's in our pipeline right now?” |
 | [giantcontext-lead-follow-up](skills/giantcontext-lead-follow-up/SKILL.md) | Reviews new form submissions on a Giant Context site, checks each person against the CRM, tags and logs them, and drafts replies. | “Who filled in the wholesale form in the last two months?” |
 
-## Install
+## Connecting
 
-Its skills use the Giant Context MCP server that the [Giant Context](https://github.com/giantcontext/skills/tree/main/plugins/giantcontext) plugin declares, so install both. In Claude Code:
-
-```
-/plugin marketplace add giantcontext/skills
-/plugin install giantcontext@giantcontext
-/plugin install giantcontext-crm@giantcontext
-```
+Its skills use the Giant Context MCP server that the [Giant Context](https://github.com/giantcontext/skills/tree/main/plugins/giantcontext) plugin declares, so they need that plugin too.
 
 [giantcontext/skills](https://github.com/giantcontext/skills) lists every Giant Context plugin and its skills.
 
