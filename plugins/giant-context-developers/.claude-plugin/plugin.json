@@ -1,5 +1,6 @@
 {
 	"name": "giant-context-developers",
+	"version": "1.0.0",
 	"displayName": "Giant Context Developers",
 	"description": "Keeps the guides in a Giant Context developer portal in step with its API reference and SDK.",
 	"author": { "name": "Giant Context", "url": "https://giantcontext.com" },

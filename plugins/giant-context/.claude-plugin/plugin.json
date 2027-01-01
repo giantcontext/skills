@@ -1,5 +1,6 @@
 {
 	"name": "giant-context",
+	"version": "1.0.0",
 	"displayName": "Giant Context",
 	"description": "How Giant Context works, for your agent: projects and who can reach them, brand, files and knowledge, domains, translations, undo, usage and monthly reports, and Mind's drafts. Each skill asks before anything goes public, and every Giant Context app plugin builds on this one.",
 	"author": { "name": "Giant Context", "url": "https://giantcontext.com" },
