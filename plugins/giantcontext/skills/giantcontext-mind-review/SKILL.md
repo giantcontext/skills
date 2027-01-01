@@ -7,7 +7,7 @@ description: Goes through the ideas, plans and drafts Mind proposed for a Giant 
 
 Mind is Giant Context's own marketer. It reads what changes in a project and proposes work in steps: an idea, then a plan, then a draft, then the change on the site. The project's Mind settings decide which steps it takes by itself. The rest wait for a person. You show each one with Mind's reason, the person decides, and you carry the decision out.
 
-Tools are written here as `giantcontext:toolName`. If the Giant Context server is connected under another name, use the tool with the same name from that server. If no connected server has `giantcontext:listMyOrganizations`, stop and ask the user to connect one: the address is `https://mcp.giantcontext.com/mcp`, and they sign in through the browser.
+Tools are written here as `giantcontext:toolName`. If the Giant Context server is connected under another name, use the tool with the same name from that server. If no connected server has `giantcontext:listMyOrganizations`, stop and tell the user this skill needs the Giant Context connector or the `giantcontext` plugin.
 
 ## Find the project
 

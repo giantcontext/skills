@@ -7,7 +7,7 @@ description: Shows what a Giant Context organization's balance went to over a pe
 
 Giant Context counts work in tokens and takes them from the organization's prepaid balance, which pays for all of its projects. You read the token reports for a period, split them by project and by kind of work, and explain what moved. This skill changes nothing.
 
-Tools are written here as `giantcontext:toolName`. If the Giant Context server is connected under another name, use the tool with the same name from that server. If no connected server has `giantcontext:listMyOrganizations`, stop and ask the user to connect one: the address is `https://mcp.giantcontext.com/mcp`, and they sign in through the browser.
+Tools are written here as `giantcontext:toolName`. If the Giant Context server is connected under another name, use the tool with the same name from that server. If no connected server has `giantcontext:listMyOrganizations`, stop and tell the user this skill needs the Giant Context connector or the `giantcontext` plugin.
 
 ## Find the organization
 

@@ -7,7 +7,7 @@ description: Puts pages, posts, help center articles and developer docs of a Gia
 
 A website can ask its readers to sign in. A page, post, help center article or developer doc marked for members shows signed-out visitors the site's sign-in page in its place, and leaves the sitemap, the feed and site search. A reader is a person invited to this one site. They have no console access and no role, and an invited reader can open every members-only page on the site. There is no way to give one reader some pages and not others.
 
-Tools are written here as `giantcontext:toolName`. If the Giant Context server is connected under another name, use the tool with the same name from that server. If no connected server has `giantcontext:listMyOrganizations`, stop and ask the user to connect one: the address is `https://mcp.giantcontext.com/mcp`, and they sign in through the browser.
+Tools are written here as `giantcontext:toolName`. If the Giant Context server is connected under another name, use the tool with the same name from that server. If no connected server has `giantcontext:listMyOrganizations`, stop and tell the user this skill needs the Giant Context connector or the `giantcontext` plugin.
 
 ## Find the project
 

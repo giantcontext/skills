@@ -15,7 +15,7 @@ Install it beside the [Giant Context](https://github.com/giantcontext/skills/tre
 
 ## Install
 
-Connect your agent to Giant Context first, as [connecting AI agents to your project](https://giantcontext.com/en/kb/integrations/connecting-ai-agents-to-your-project) describes. Then, in Claude Code:
+Its skills use the Giant Context MCP server that the [Giant Context](https://github.com/giantcontext/skills/tree/main/plugins/giantcontext) plugin declares, so install both. In Claude Code:
 
 ```
 /plugin marketplace add giantcontext/skills
@@ -27,9 +27,7 @@ Connect your agent to Giant Context first, as [connecting AI agents to your proj
 
 ## What it sends
 
-Each skill works through the Giant Context MCP server at `https://mcp.giantcontext.com/mcp`, signed in as you, with your role in each project. What you ask your agent to read or change goes there and to no other service. Giant Context keeps what it writes, such as pages, contacts and notes, until you delete it, as the [privacy policy](https://giantcontext.com/en/privacy) describes.
-
-
+Each skill works through the Giant Context MCP server, which the Giant Context plugin declares, signed in as you, with your role in each project. What you ask your agent to read or change goes there and to no other service. Giant Context keeps what it writes, such as pages, contacts and notes, until you delete it, as the [privacy policy](https://giantcontext.com/en/privacy) describes.
 
 ## Licence
 

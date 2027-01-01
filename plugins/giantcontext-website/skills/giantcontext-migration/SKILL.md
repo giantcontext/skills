@@ -7,7 +7,7 @@ description: Moves the pages, posts and pictures of another website into a Giant
 
 You bring the old site's pages over as drafts, check each one against the original, and send every old address to its new page. The console's site import does most of the moving. The tools here check what it made, move what it left, and add the redirects.
 
-Tools are written here as `giantcontext:toolName`. If the Giant Context server is connected under another name, use the tool with the same name from that server. If no connected server has `giantcontext:listMyOrganizations`, stop and ask the user to connect one: the address is `https://mcp.giantcontext.com/mcp`, and they sign in through the browser.
+Tools are written here as `giantcontext:toolName`. If the Giant Context server is connected under another name, use the tool with the same name from that server. If no connected server has `giantcontext:listMyOrganizations`, stop and tell the user this skill needs the Giant Context connector or the `giantcontext` plugin.
 
 Copy this checklist and tick it off as you go:
 

@@ -7,7 +7,7 @@ description: Checks every Giant Context project a person can reach and gives one
 
 You read the same few things in each project the user can reach, then write one line per project with the most urgent first. This skill changes nothing.
 
-Tools are written here as `giantcontext:toolName`. If the Giant Context server is connected under another name, use the tool with the same name from that server. If no connected server has `giantcontext:listMyOrganizations`, stop and ask the user to connect one: the address is `https://mcp.giantcontext.com/mcp`, and they sign in through the browser.
+Tools are written here as `giantcontext:toolName`. If the Giant Context server is connected under another name, use the tool with the same name from that server. If no connected server has `giantcontext:listMyOrganizations`, stop and tell the user this skill needs the Giant Context connector or the `giantcontext` plugin.
 
 ## List the projects
 

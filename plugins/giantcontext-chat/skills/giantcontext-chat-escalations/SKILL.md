@@ -7,7 +7,7 @@ description: Works through the visitors a Giant Context site's chat handed to a 
 
 When a visitor asks the chat for a person, the chat takes their address and what they need, then tells the team. You find those handoffs, read each one, gather the answer and draft a reply. A person sends it. No tool here replies in the chat or sends a one-off email.
 
-Tools are written here as `giantcontext:toolName`. If the Giant Context server is connected under another name, use the tool with the same name from that server. If no connected server has `giantcontext:listMyOrganizations`, stop and ask the user to connect one: the address is `https://mcp.giantcontext.com/mcp`, and they sign in through the browser.
+Tools are written here as `giantcontext:toolName`. If the Giant Context server is connected under another name, use the tool with the same name from that server. If no connected server has `giantcontext:listMyOrganizations`, stop and tell the user this skill needs the Giant Context connector or the `giantcontext` plugin.
 
 ## Find the project
 

@@ -7,7 +7,7 @@ description: Keeps the hand-written guides in a Giant Context developer portal i
 
 A developer portal has two halves. The API reference and the SDK methods come from the synced OpenAPI spec and SDK, and nothing here edits them. The guides are written by hand, filed in categories, and fall behind when the API changes. You compare the two, fix the guides, and write new ones from the reference.
 
-Tools are written here as `giantcontext:toolName`. If the Giant Context server is connected under another name, use the tool with the same name from that server. If no connected server has `giantcontext:listMyOrganizations`, stop and ask the user to connect one: the address is `https://mcp.giantcontext.com/mcp`, and they sign in through the browser.
+Tools are written here as `giantcontext:toolName`. If the Giant Context server is connected under another name, use the tool with the same name from that server. If no connected server has `giantcontext:listMyOrganizations`, stop and tell the user this skill needs the Giant Context connector or the `giantcontext` plugin.
 
 ## Find the project
 

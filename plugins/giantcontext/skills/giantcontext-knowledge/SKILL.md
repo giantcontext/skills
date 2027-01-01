@@ -7,7 +7,7 @@ description: Adds what a business knows to its Giant Context project as files th
 
 The AI reads the project's files when it writes pages, answers the chat and drafts emails. A public file is a fact it may quote. A private file is background it uses and never prints. You save what the person knows as a file, with the privacy they choose, and settle facts that two files state differently.
 
-Tools are written here as `giantcontext:toolName`. If the Giant Context server is connected under another name, use the tool with the same name from that server. If no connected server has `giantcontext:listMyOrganizations`, stop and ask the user to connect one: the address is `https://mcp.giantcontext.com/mcp`, and they sign in through the browser.
+Tools are written here as `giantcontext:toolName`. If the Giant Context server is connected under another name, use the tool with the same name from that server. If no connected server has `giantcontext:listMyOrganizations`, stop and tell the user this skill needs the Giant Context connector or the `giantcontext` plugin.
 
 ## Find the project
 

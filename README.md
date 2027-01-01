@@ -36,7 +36,6 @@ How Giant Context works, for your agent: projects and who can reach them, brand,
 | [giantcontext-segments](plugins/giantcontext/skills/giantcontext-segments/SKILL.md) | Defines a group of people in a Giant Context project from a plain description, checks who is in it, and renames, narrows or deletes one. | “Make a segment of our wholesale customers.” |
 | [giantcontext-translations](plugins/giantcontext/skills/giantcontext-translations/SKILL.md) | Finds and fixes missing, stale or awkward translations on a Giant Context site in each language the project serves, across pages, posts, articles, emails, the header and footer, and the items its lists print. | “Is anything on the site missing in French?” |
 | [giantcontext-undo](plugins/giantcontext/skills/giantcontext-undo/SKILL.md) | Puts back an earlier version of a page, post, article, email, form, header or footer on a Giant Context site, or restores something deleted from the trash, after showing what comes back and what is lost. | “Undo my last change to the About page.” |
-| [giantcontext-upload-files](plugins/giantcontext/skills/giantcontext-upload-files/SKILL.md) | Upload images, PDFs and other files from this computer to a Giant Context project, or replace files already in its library. | “Put the three photos from my desktop on our Giant Context site.” |
 | [giantcontext-usage](plugins/giantcontext/skills/giantcontext-usage/SKILL.md) | Shows what a Giant Context organization's balance went to over a period, by project and by kind of work such as content generation, Mind, translation and chat, and explains a jump in usage. | “What did we spend last month, and on what?” |
 | [giantcontext-whats-changed](plugins/giantcontext/skills/giantcontext-whats-changed/SKILL.md) | Reports what changed in a Giant Context project over a period and who changed it, covering saves to pages, posts, emails and the site's header and footer, publishes, deletes, accepted drafts and failed runs, and changes nothing. | “What changed on the site this week?” |
 
@@ -158,23 +157,9 @@ Keeps the guides in a Giant Context developer portal in step with its API refere
 
 ## Before you start
 
-Connect your agent to Giant Context at this address and sign in when your browser opens:
+The `giantcontext` plugin connects your agent to the Giant Context MCP server, and you sign in through your browser the first time a skill uses it. Your agent works with your role, so it can do what you can do and no more.
 
-```
-https://mcp.giantcontext.com/mcp
-```
-
-Name the server `giantcontext`, since the skills use that name. In Claude Code:
-
-```bash
-claude mcp add --transport http giantcontext https://mcp.giantcontext.com/mcp
-```
-
-If you already connected it under another name, keep it. Each skill tells your agent to use the same tools from your server.
-
-[Connecting AI agents to your project](https://giantcontext.com/en/kb/integrations/connecting-ai-agents-to-your-project) has the steps for each client. Your agent works with your role, so it can do what you can do and no more.
-
-`giantcontext-upload-files` works with a second server, [Giant Context Files](https://github.com/giantcontext/mcp-files), which runs on your computer and sends files from one folder to your project's library.
+If your agent already reaches Giant Context another way, keep it. Each skill tells your agent to use the same tools from that server.
 
 ## Install
 

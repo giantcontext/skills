@@ -7,7 +7,7 @@ description: Finds why a page on a Giant Context site looks or behaves wrong, su
 
 You picture the page, find the element at fault, read the CSS and the scripts behind it, change its classes, and picture it again. A fix to one element is usually one class.
 
-Tools are written here as `giantcontext:toolName`. If the Giant Context server is connected under another name, use the tool with the same name from that server. If no connected server has `giantcontext:listMyOrganizations`, stop and ask the user to connect one: the address is `https://mcp.giantcontext.com/mcp`, and they sign in through the browser.
+Tools are written here as `giantcontext:toolName`. If the Giant Context server is connected under another name, use the tool with the same name from that server. If no connected server has `giantcontext:listMyOrganizations`, stop and tell the user this skill needs the Giant Context connector or the `giantcontext` plugin.
 
 Copy this checklist and tick it off as you go:
 

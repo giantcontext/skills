@@ -7,7 +7,7 @@ description: Adds or changes the small files a Giant Context site serves to othe
 
 A site answers a few addresses that are files, not pages. You read what each serves now, write the new text after a yes, and open the address to check it. Each of these is live on every domain of the project the moment it is saved.
 
-Tools are written here as `giantcontext:toolName`. If the Giant Context server is connected under another name, use the tool with the same name from that server. If no connected server has `giantcontext:listMyOrganizations`, stop and ask the user to connect one: the address is `https://mcp.giantcontext.com/mcp`, and they sign in through the browser.
+Tools are written here as `giantcontext:toolName`. If the Giant Context server is connected under another name, use the tool with the same name from that server. If no connected server has `giantcontext:listMyOrganizations`, stop and tell the user this skill needs the Giant Context connector or the `giantcontext` plugin.
 
 | Address | What it is | Changed with |
 | --- | --- | --- |

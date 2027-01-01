@@ -7,7 +7,7 @@ description: Finds addresses on a Giant Context site that visitors can't open an
 
 You find the addresses visitors reach that answer "not found", match each to the page that replaced it, and add the redirects after a yes. No tool edits or removes a redirect, so a wrong one stays until a person fixes it in the console. The yes comes before every save.
 
-Tools are written here as `giantcontext:toolName`. If the Giant Context server is connected under another name, use the tool with the same name from that server. If no connected server has `giantcontext:listMyOrganizations`, stop and ask the user to connect one: the address is `https://mcp.giantcontext.com/mcp`, and they sign in through the browser.
+Tools are written here as `giantcontext:toolName`. If the Giant Context server is connected under another name, use the tool with the same name from that server. If no connected server has `giantcontext:listMyOrganizations`, stop and tell the user this skill needs the Giant Context connector or the `giantcontext` plugin.
 
 ## Find the project
 

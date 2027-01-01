@@ -7,7 +7,7 @@ description: Changes the colours, fonts, logo, favicon, button and card style, w
 
 You read the brand the site wears, show each value you would change, save after a yes and look at the pages. A brand has no draft and no history. A save is live at once, and the values you read first are the only way back.
 
-Tools are written here as `giantcontext:toolName`. If the Giant Context server is connected under another name, use the tool with the same name from that server. If no connected server has `giantcontext:listMyOrganizations`, stop and ask the user to connect one: the address is `https://mcp.giantcontext.com/mcp`, and they sign in through the browser.
+Tools are written here as `giantcontext:toolName`. If the Giant Context server is connected under another name, use the tool with the same name from that server. If no connected server has `giantcontext:listMyOrganizations`, stop and tell the user this skill needs the Giant Context connector or the `giantcontext` plugin.
 
 ## Find the project and its brand
 

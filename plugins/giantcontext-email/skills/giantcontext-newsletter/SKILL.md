@@ -7,7 +7,7 @@ description: Prepares a newsletter in a Giant Context project from recent posts,
 
 You write the email as a draft, check who could get it, and hand it over for sending. The tools send to one person at a time and can't send to a whole list, so the user starts the full send in the Giant Context console.
 
-Tools are written here as `giantcontext:toolName`. If the Giant Context server is connected under another name, use the tool with the same name from that server. If no connected server has `giantcontext:listMyOrganizations`, stop and ask the user to connect one: the address is `https://mcp.giantcontext.com/mcp`, and they sign in through the browser.
+Tools are written here as `giantcontext:toolName`. If the Giant Context server is connected under another name, use the tool with the same name from that server. If no connected server has `giantcontext:listMyOrganizations`, stop and tell the user this skill needs the Giant Context connector or the `giantcontext` plugin.
 
 ## Find the project
 

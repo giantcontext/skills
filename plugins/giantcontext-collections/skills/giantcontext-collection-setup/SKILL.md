@@ -7,7 +7,7 @@ description: Designs a new collection on a Giant Context site, such as events, c
 
 A collection holds items of one kind with the same fields, such as events with a name, a date and a place. Pages print the items through a loop, and each item can have a page of its own. You design the fields, make the collection and put it on a page. You also change the fields of a collection that exists, or retire one.
 
-Tools are written here as `giantcontext:toolName`. If the Giant Context server is connected under another name, use the tool with the same name from that server. If no connected server has `giantcontext:listMyOrganizations`, stop and ask the user to connect one: the address is `https://mcp.giantcontext.com/mcp`, and they sign in through the browser.
+Tools are written here as `giantcontext:toolName`. If the Giant Context server is connected under another name, use the tool with the same name from that server. If no connected server has `giantcontext:listMyOrganizations`, stop and tell the user this skill needs the Giant Context connector or the `giantcontext` plugin.
 
 Adding, changing or hiding the items in a list that exists is a separate job. This one makes the list and changes its shape.
 

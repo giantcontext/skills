@@ -7,7 +7,7 @@ description: Has Giant Context's writer design and write a page, post, help arti
 
 You write what the page is for and every fact it may use. The platform's writer lays it out, writes it in the site's voice, makes its pictures, checks it against the site and hands back a draft. A person accepts it or rejects it. A draft takes five to fifteen minutes and is paid from the organization's prepaid balance. Nothing reaches the site until someone accepts it.
 
-Tools are written here as `giantcontext:toolName`. If the Giant Context server is connected under another name, use the tool with the same name from that server. If no connected server has `giantcontext:listMyOrganizations`, stop and ask the user to connect one: the address is `https://mcp.giantcontext.com/mcp`, and they sign in through the browser.
+Tools are written here as `giantcontext:toolName`. If the Giant Context server is connected under another name, use the tool with the same name from that server. If no connected server has `giantcontext:listMyOrganizations`, stop and tell the user this skill needs the Giant Context connector or the `giantcontext` plugin.
 
 Mind is Giant Context's own marketer. It uses the same writer for the drafts it proposes. Those wait for a person in the Mind queue, which giantcontext-mind-review goes through.
 

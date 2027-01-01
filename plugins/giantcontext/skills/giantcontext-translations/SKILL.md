@@ -7,7 +7,7 @@ description: Finds and fixes missing, stale or awkward translations on a Giant C
 
 You read each document in each language the project serves, list what is missing or reads wrong, agree the tone on one sample, and fix the rest after a yes. You change the words of a language and leave the default language alone unless the user asks.
 
-Tools are written here as `giantcontext:toolName`. If the Giant Context server is connected under another name, use the tool with the same name from that server. If no connected server has `giantcontext:listMyOrganizations`, stop and ask the user to connect one: the address is `https://mcp.giantcontext.com/mcp`, and they sign in through the browser.
+Tools are written here as `giantcontext:toolName`. If the Giant Context server is connected under another name, use the tool with the same name from that server. If no connected server has `giantcontext:listMyOrganizations`, stop and tell the user this skill needs the Giant Context connector or the `giantcontext` plugin.
 
 ## Find the project
 

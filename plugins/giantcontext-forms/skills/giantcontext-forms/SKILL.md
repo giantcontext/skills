@@ -7,7 +7,7 @@ description: Builds a form on a Giant Context site or changes the questions and 
 
 A form is its own document in the Forms app. A page shows it through a Form section that points at it, so one form can sit on several pages and every entry lands in one place. A change to a form shows at once on every page that shows it.
 
-Tools are written here as `giantcontext:toolName`. If the Giant Context server is connected under another name, use the tool with the same name from that server. If no connected server has `giantcontext:listMyOrganizations`, stop and ask the user to connect one: the address is `https://mcp.giantcontext.com/mcp`, and they sign in through the browser.
+Tools are written here as `giantcontext:toolName`. If the Giant Context server is connected under another name, use the tool with the same name from that server. If no connected server has `giantcontext:listMyOrganizations`, stop and tell the user this skill needs the Giant Context connector or the `giantcontext` plugin.
 
 ## Find the project
 

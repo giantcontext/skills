@@ -7,7 +7,7 @@ description: Writes the emails a Giant Context project's Mind sends on its own w
 
 Mind, Giant Context's marketer, reads each person's record and picks emails for them from the project's published emails that carry a trigger description. You write the email and the trigger, show both, and publish after a yes. From then on Mind decides who gets it and when.
 
-Tools are written here as `giantcontext:toolName`. If the Giant Context server is connected under another name, use the tool with the same name from that server. If no connected server has `giantcontext:listMyOrganizations`, stop and ask the user to connect one: the address is `https://mcp.giantcontext.com/mcp`, and they sign in through the browser.
+Tools are written here as `giantcontext:toolName`. If the Giant Context server is connected under another name, use the tool with the same name from that server. If no connected server has `giantcontext:listMyOrganizations`, stop and tell the user this skill needs the Giant Context connector or the `giantcontext` plugin.
 
 ## Find the project
 

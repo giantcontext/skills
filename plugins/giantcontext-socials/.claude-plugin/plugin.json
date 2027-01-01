@@ -1,6 +1,6 @@
 {
 	"name": "giantcontext-socials",
-	"version": "1.0.1",
+	"version": "2027.1.288",
 	"displayName": "Giant Context Socials",
 	"description": "Writes social posts for each account a Giant Context project posts to, looks after those accounts, and announces a product release.",
 	"author": { "name": "Giant Context", "url": "https://giantcontext.com" },

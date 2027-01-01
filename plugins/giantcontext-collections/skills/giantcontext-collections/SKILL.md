@@ -7,7 +7,7 @@ description: Keeps a Giant Context collection up to date, such as a menu, price 
 
 A collection is a list that a Giant Context site prints on its pages. Change the item and each page that shows it follows. Leave the page's HTML alone.
 
-Tools are written here as `giantcontext:toolName`. If the Giant Context server is connected under another name, use the tool with the same name from that server. If no connected server has `giantcontext:listMyOrganizations`, stop and ask the user to connect one: the address is `https://mcp.giantcontext.com/mcp`, and they sign in through the browser.
+Tools are written here as `giantcontext:toolName`. If the Giant Context server is connected under another name, use the tool with the same name from that server. If no connected server has `giantcontext:listMyOrganizations`, stop and tell the user this skill needs the Giant Context connector or the `giantcontext` plugin.
 
 This skill covers the lists a project defines for itself, plus the website's `team`. Don't use it for `posts`, `pages`, `articles`, `categories`, `vars` or `legalDocuments`, which have their own rules.
 

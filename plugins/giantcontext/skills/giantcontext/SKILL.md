@@ -7,7 +7,7 @@ description: Works in a Giant Context project through its MCP server. Use whenev
 
 Giant Context is an AI marketing platform: nine apps (website, email, socials, forms, knowledge base, developer portal, collections, CRM, chat) on one dataset per project. Most operations the console runs are tools on this server. You act as the signed-in user, with their role, in the organizations and projects they belong to.
 
-Tools are written here as `giantcontext:toolName`. If the Giant Context server is connected under another name, use the tool with the same name from that server. If no connected server has `giantcontext:listMyOrganizations`, stop and ask the user to connect one: the address is `https://mcp.giantcontext.com/mcp`, and they sign in through the browser.
+Tools are written here as `giantcontext:toolName`. If the Giant Context server is connected under another name, use the tool with the same name from that server. If no connected server has `giantcontext:listMyOrganizations`, stop and tell the user this skill needs the Giant Context connector or the `giantcontext` plugin.
 
 ## Build it, edit it or brief it
 

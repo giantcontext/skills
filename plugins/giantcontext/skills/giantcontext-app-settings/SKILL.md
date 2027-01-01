@@ -7,7 +7,7 @@ description: Reads and changes the app-wide settings of a Giant Context project,
 
 Each app in a project has a few settings that hold for the whole app, not for one page, form or email. You read them, change the keys the user asked about, and check what followed from the save.
 
-Tools are written here as `giantcontext:toolName`. If the Giant Context server is connected under another name, use the tool with the same name from that server. If no connected server has `giantcontext:listMyOrganizations`, stop and ask the user to connect one: the address is `https://mcp.giantcontext.com/mcp`, and they sign in through the browser.
+Tools are written here as `giantcontext:toolName`. If the Giant Context server is connected under another name, use the tool with the same name from that server. If no connected server has `giantcontext:listMyOrganizations`, stop and tell the user this skill needs the Giant Context connector or the `giantcontext` plugin.
 
 ## Find the project and the app
 

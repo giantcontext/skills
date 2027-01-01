@@ -7,7 +7,7 @@ description: Builds a new page or blog post on a Giant Context site as a draft, 
 
 You write the page as a draft, show it, and publish it after a yes. To change a page that is already live, don't use these steps: a save there shows at once.
 
-Tools are written here as `giantcontext:toolName`. If the Giant Context server is connected under another name, use the tool with the same name from that server. If no connected server has `giantcontext:listMyOrganizations`, stop and ask the user to connect one: the address is `https://mcp.giantcontext.com/mcp`, and they sign in through the browser.
+Tools are written here as `giantcontext:toolName`. If the Giant Context server is connected under another name, use the tool with the same name from that server. If no connected server has `giantcontext:listMyOrganizations`, stop and tell the user this skill needs the Giant Context connector or the `giantcontext` plugin.
 
 Copy this checklist and tick it off as you go:
 
