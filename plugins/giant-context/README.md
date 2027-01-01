@@ -2,7 +2,7 @@
 
 How Giant Context works, for your agent: projects and who can reach them, brand, files and knowledge, domains, translations, undo, usage and monthly reports, and Mind's drafts. Each skill asks before anything goes public, and every Giant Context app plugin builds on this one.
 
-Every Giant Context app plugin builds on this one and installs it with itself.
+It knows how the platform works, so install it beside any Giant Context app plugin.
 
 ## Skills
 

@@ -11,6 +11,5 @@
 	"supportUrl": "https://giantcontext.com/en/contact",
 	"privacyPolicyUrl": "https://giantcontext.com/en/privacy",
 	"termsOfServiceUrl": "https://giantcontext.com/en/terms",
-	"keywords": ["giant-context", "crm", "sales", "leads"],
-	"dependencies": ["giant-context"]
+	"keywords": ["giant-context", "crm", "sales", "leads"]
 }

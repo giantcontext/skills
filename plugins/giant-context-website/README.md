@@ -2,7 +2,7 @@
 
 Pages and posts on a Giant Context site, its header and footer, popups, search listings, members-only pages and accessibility, moving an old site over, and a check before launch.
 
-It builds on the [Giant Context](https://github.com/giantcontext/skills/tree/main/plugins/giant-context) plugin, which installs with it.
+Install it beside the [Giant Context](https://github.com/giantcontext/skills/tree/main/plugins/giant-context) plugin, which knows how the platform works.
 
 ## Skills
 
@@ -28,6 +28,7 @@ Connect your agent to Giant Context first, as [connecting AI agents to your proj
 
 ```
 /plugin marketplace add giantcontext/skills
+/plugin install giant-context@giantcontext
 /plugin install giant-context-website@giantcontext
 ```
 

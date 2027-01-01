@@ -2,7 +2,7 @@
 
 Skills that teach your coding agent to run your [Giant Context](https://giantcontext.com) site. The Giant Context MCP server gives your agent the tools. A skill gives it the steps, so it asks before a public change and checks the page afterwards.
 
-The skills come as Claude Code plugins: `giant-context` for the platform as a whole, and one for each app. Every app plugin builds on `giant-context`, which installs with it.
+The skills come as Claude Code plugins: `giant-context` for the platform as a whole, and one for each app. Install `giant-context` beside any app plugin, since it knows how the platform works.
 
 ## Plugins
 
@@ -178,14 +178,13 @@ If you already connected it under another name, keep it. Each skill tells your a
 
 ## Install
 
-In Claude Code, add this repository as a plugin marketplace, then install the plugins for the apps you use:
+In Claude Code, add this repository as a plugin marketplace, then install `giant-context` and the plugins for the apps you use:
 
 ```
 /plugin marketplace add giantcontext/skills
+/plugin install giant-context@giantcontext
 /plugin install giant-context-website@giantcontext
 ```
-
-`giant-context` comes with any app plugin. Install it alone with `/plugin install giant-context@giantcontext`.
 
 To pick single skills instead, copy a skill's whole folder from `plugins/<plugin>/skills/` into your agent's skills folder: `~/.claude/skills` for Claude Code, or `.claude/skills` in a repository so your team gets it too. Some skills keep a `reference` folder beside `SKILL.md`, which is why the whole folder goes. Start with `giant-context`, which knows how the whole platform works, and the skills for the jobs you do most.
 
