@@ -1,6 +1,6 @@
 # Giant Context
 
-How Giant Context works, for your agent: projects and who can reach them, brand, files and knowledge, domains, translations, undo, usage and monthly reports, and Mind's drafts. Each skill asks before anything goes public, and every Giant Context app plugin builds on this one.
+How Giant Context works, for your agent: projects and who can reach them, brand, files and knowledge, domains, translations, undo, usage and monthly reports, and Mind's drafts. Each skill asks before anything goes public. Install it beside any Giant Context app plugin.
 
 It knows how the platform works, so install it beside any Giant Context app plugin.
 
@@ -44,6 +44,12 @@ Connect your agent to Giant Context first, as [connecting AI agents to your proj
 ```
 
 [giantcontext/skills](https://github.com/giantcontext/skills) lists every Giant Context plugin and its skills.
+
+## What it sends
+
+Each skill works through the Giant Context MCP server at `https://mcp.giantcontext.com/mcp`, signed in as you, with your role in each project. What you ask your agent to read or change goes there and to no other service. Giant Context keeps what it writes, such as pages, contacts and notes, until you delete it, as the [privacy policy](https://giantcontext.com/en/privacy) describes.
+
+`giantcontext-upload-files` also uses [Giant Context Files](https://github.com/giantcontext/mcp-files), a server on your computer that sends files from one folder to your project's library.
 
 ## Licence
 

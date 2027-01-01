@@ -34,6 +34,12 @@ Connect your agent to Giant Context first, as [connecting AI agents to your proj
 
 [giantcontext/skills](https://github.com/giantcontext/skills) lists every Giant Context plugin and its skills.
 
+## What it sends
+
+Each skill works through the Giant Context MCP server at `https://mcp.giantcontext.com/mcp`, signed in as you, with your role in each project. What you ask your agent to read or change goes there and to no other service. Giant Context keeps what it writes, such as pages, contacts and notes, until you delete it, as the [privacy policy](https://giantcontext.com/en/privacy) describes.
+
+
+
 ## Licence
 
 [MIT](LICENSE)

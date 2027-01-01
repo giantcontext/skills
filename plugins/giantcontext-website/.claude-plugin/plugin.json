@@ -1,6 +1,6 @@
 {
 	"name": "giantcontext-website",
-	"version": "1.0.0",
+	"version": "1.0.1",
 	"displayName": "Giant Context Website",
 	"description": "Pages and posts on a Giant Context site, its header and footer, popups, search listings, members-only pages and accessibility, moving an old site over, and a check before launch.",
 	"author": { "name": "Giant Context", "url": "https://giantcontext.com" },

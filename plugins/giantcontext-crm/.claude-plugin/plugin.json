@@ -1,6 +1,6 @@
 {
 	"name": "giantcontext-crm",
-	"version": "1.0.0",
+	"version": "1.0.1",
 	"displayName": "Giant Context CRM",
 	"description": "Prepares a call, follows up new leads, reviews the accounts that went quiet and keeps the deal pipeline in a Giant Context CRM current.",
 	"author": { "name": "Giant Context", "url": "https://giantcontext.com" },

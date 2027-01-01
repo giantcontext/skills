@@ -8,7 +8,7 @@ The skills come as Claude Code plugins: `giantcontext` for the platform as a who
 
 ### Giant Context
 
-How Giant Context works, for your agent: projects and who can reach them, brand, files and knowledge, domains, translations, undo, usage and monthly reports, and Mind's drafts. Each skill asks before anything goes public, and every Giant Context app plugin builds on this one.
+How Giant Context works, for your agent: projects and who can reach them, brand, files and knowledge, domains, translations, undo, usage and monthly reports, and Mind's drafts. Each skill asks before anything goes public. Install it beside any Giant Context app plugin.
 
 `/plugin install giantcontext@giantcontext`
 
