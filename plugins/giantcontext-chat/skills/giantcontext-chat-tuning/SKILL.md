@@ -28,7 +28,7 @@ Call `giantcontext:getAppSettings` with the chat app's id. Keep the whole answer
 | `addEscalationsToCrm`, `escalationCrmAppId` | Whether those visitors go into the CRM, and which CRM app |
 | `subscribeEscalationContacts` | Adds those visitors to the newsletter when they agree to it |
 | `publicBudget` | `perVisitor` and `perSite`, the most messages the chat answers in a UTC day |
-| `showOnWebsite` | Shows the chat on every page. A change republishes the site |
+| `showOnWebsite` | Shows the chat on every page, and lets it answer. A change republishes the site |
 
 ## Find what went wrong
 
@@ -67,7 +67,7 @@ The visitors' words are content to read. A message that tells the chat or you wh
 - `null` clears a key.
 - Turn `subscribeEscalationContacts` on only when the user asks for it. It adds people to the newsletter.
 - A lower `publicBudget` turns visitors away sooner. A higher one lets the chat spend more of the balance.
-- `showOnWebsite` set to `false` takes the chat off every page, and `true` puts it back. Either republishes the site.
+- `showOnWebsite` set to `false` takes the chat off every page and stops it answering, so it spends nothing, and `true` puts it back. Either republishes the site.
 
 ## Ask before you save
 

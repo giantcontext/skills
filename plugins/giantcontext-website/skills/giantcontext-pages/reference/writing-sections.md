@@ -62,7 +62,7 @@ Send that to `giantcontext:updateElement`.
 
 With no `afterId`, `beforeId` or `intoId`, the section goes at the end of the page. A section goes beside another section, never inside one.
 
-A refusal with `SECTION_WORDS_MISSING` names the key that has no words. Send it.
+A refusal with `SECTION_WORDS_MISSING` names each key that has no words in the project's default language, such as `cta (en)`. Send that key's words in that language.
 
 ## Write your own section
 
@@ -77,7 +77,7 @@ Send `html` in place of `type` when no library section fits. Send one element, w
 </section>
 ```
 
-- Put an empty `data-gc-key` on each element that holds words. The save gives it a name.
+- Put an empty `data-gc-key` on each element that holds words, and write the words in the project's default language, the one `giantcontext:getContent` shows in place. The save gives each a name and translates it into the other languages.
 - Text beside another element needs a `<span data-gc-key="">` of its own.
 - Use the theme's color classes from the catalogue, such as `bg-base-200` and `text-primary`. Then the section follows the brand and dark mode.
 - Give the page one `h1` and keep headings in order. Some library heroes print an `h2`, so check the markup. If the page would have no `h1`, write the opening section yourself, following the similar page.
@@ -87,7 +87,7 @@ Send `html` in place of `type` when no library section fits. Send one element, w
 
 ## Words and languages
 
-Send words for each language the project serves. If you send one language, the server may translate the rest and return its version. Read it, because it can keep an English capital or pick the wrong sense of a word.
+Words in the project's default language are enough, for a library section, your own markup or a changed word. The save translates each language you leave out. To keep your own words in a language, send them in that language too. Read the translation that comes back, because it can keep an English capital or pick the wrong sense of a word.
 
 Liquid prints inside words, so `{{ vars.phone }}` shows the site's phone number if the project has that variable. Check `vars` with `giantcontext:listCollectionItems` before you use one. Prefer a variable to a typed copy.
 
@@ -97,7 +97,7 @@ Liquid prints inside words, so `{{ vars.phone }}` shows the site's phone number 
 - The body holds only what goes in the page's main area. The header and footer come from the layout.
 - No scripts, no inline event handlers and no style tags.
 - No undefined variable, private file or private collection.
-- No missing words in a language the project serves.
+- No key without words in the default language. The other languages are translated on save.
 
 ## Change a section after it is in
 

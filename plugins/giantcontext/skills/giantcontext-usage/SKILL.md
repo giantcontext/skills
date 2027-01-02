@@ -1,11 +1,11 @@
 ---
 name: giantcontext-usage
-description: Shows what a Giant Context organization's balance went to over a period, by project and by kind of work such as content generation, Mind, translation and chat, and explains a jump in usage. Use when someone asks about usage, spending, tokens or their balance, which project uses the most, or why spending went up. How a site did with visitors and leads belongs to the monthly report skill.
+description: Shows what a Giant Context organization's balance went to over a period, by project and by the bill's lines, such as Mind's drafts, reading uploads, translation and chat answers, and explains a jump in usage by the switch that would turn it down. Use when someone asks about usage, spending, tokens or their balance, which project uses the most, or why spending went up. How a site did with visitors and leads belongs to the monthly report skill.
 ---
 
 # Read where the balance goes
 
-Giant Context counts work in tokens and takes them from the organization's prepaid balance, which pays for all of its projects. You read the token reports for a period, split them by project and by kind of work, and explain what moved. This skill changes nothing.
+Giant Context counts work in tokens and takes them from the organization's prepaid balance, which pays for all of its projects. You read the token reports for a period, split them by project and by the bill's lines, and explain what moved and which switch turns it down. This skill changes nothing.
 
 Tools are written here as `giantcontext:toolName`. If the Giant Context server is connected under another name, use the tool with the same name from that server. If no connected server has `giantcontext:listMyOrganizations`, stop and tell the user this skill needs the Giant Context connector or the `giantcontext` plugin.
 
@@ -28,7 +28,7 @@ Call `giantcontext:getAnalyticsReport` with the organization's id and one `dimen
 
 | Question | Dimension | What comes back |
 | --- | --- | --- |
-| What the bill counted, by kind of work | `spend-by-part` | Rows of `value`, the kind of work, and `units`, its tokens |
+| What the bill counted, by line | `spend-by-part` | Rows of `value`, the bill's line, and `units`, its tokens |
 | The bill's total over time | `billed-units-over-time`, with `interval` | Tokens per day, week or month |
 | Which project used the most | `tokens-by-project` | Rows of `value`, a project id, and `tokens` |
 | Tokens as they happened | `billable-tokens-over-time`, with `interval: "day"` | Tokens per day, up to now |
@@ -36,13 +36,13 @@ Call `giantcontext:getAnalyticsReport` with the organization's id and one `dimen
 
 For Mind, call `giantcontext:getMindStatus` with each project's id. `spentCents` is what Mind and its drafting spent on the project this calendar month, and `budgetCents` is what it may spend on its own. Both are in cents and cover the current month only.
 
-Write each kind of work in plain words. [Kinds of work](reference/parts.md) gives the console's name for each `value` and what it covers. Your own calls through the MCP server count too, as `mcp`.
+Write each line in the console's words. [The bill's lines](reference/parts.md) gives the console's name for each `value`, the switch that turns it down and what it covers. Your own calls through the MCP server count too, as `connected-ai`.
 
 If a call fails or comes back empty, say so and leave that number out. Never fill one in.
 
 ## Check before you write
 
-1. The kinds of work from `spend-by-part` add up to the total from `billed-units-over-time` for the same dates. If they don't, give both and say so.
+1. The lines from `spend-by-part` add up to the total from `billed-units-over-time` for the same dates. If they don't, give both and say so.
 2. The bill's reports, `spend-by-part` and `billed-units-over-time`, are built once a night for each finished UTC day. Today isn't in them yet. `billable-tokens-over-time` and the `tokens-by-*` reports read the event log, which is live, so they run a little ahead. Keep each total to one source.
 3. `tokens-by-project` leaves out usage that belongs to no project, so its rows can add up to less than the total. A project id that `giantcontext:listProjects` doesn't return is a deleted project. Call it that.
 4. Give counts beside percentages. A rise from 2,000 to 4,000 tokens is "up 100%" and still small.
@@ -64,9 +64,9 @@ Keep it short, for someone who has two minutes:
 ```markdown
 # Usage, <period>
 
-<Two sentences: the total, the biggest kind of work and the biggest project, and the change from the period before.>
+<Two sentences: the total, the biggest line and the biggest project, and the change from the period before.>
 
-| Kind of work | Tokens | Share |
+| Line | Tokens | Share |
 | --- | --- | --- |
 
 | Project | Tokens |

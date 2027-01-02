@@ -1,6 +1,6 @@
 {
 	"name": "giantcontext-chat",
-	"version": "2027.1.289",
+	"version": "2027.1.290",
 	"displayName": "Giant Context Chat",
 	"description": "Tunes how a Giant Context site's chat answers, works through the visitors it handed to a person, and gathers the week's inbox of who is still waiting.",
 	"author": { "name": "Giant Context", "url": "https://giantcontext.com" },

@@ -127,7 +127,7 @@ Call `giantcontext:deleteCollectionItem` only when the user asks to delete. It m
 2. Wait for the publish. For an item with a page of its own, the save answers with a `publishRunId`. That run covers the item's own page. A second one, titled "Updating the pages that show what changed", rebuilds the pages that list it. Wait 30 seconds, then call `giantcontext:listWorkflowRuns` with `sort: "createdAt:desc"` and the filter `{ "key": "type", "values": ["website-publish"] }`. If a run made after your save is still going, look again in 20 seconds.
 3. Open the pages you found above and look for the change. If a page was open before, reload it. `giantcontext:listProjectUrls` gives each page's `host` and `path`. A site with several languages puts the language first: `https://<host>/<language>/<path>`. Check each language. A site with one language uses the path as it is.
 4. Judge by what a visitor sees. A page can hold an item in its HTML and hide it.
-5. If a run failed, `giantcontext:getWorkflowRun` names the step and the reason. Report both, and don't save again to force it.
+5. If a run failed, `giantcontext:getWorkflowRun` lists its `failures` with the step that died first. Each one gives the step, the page it was publishing in `name`, and that step's own error in `reason`. A `host-files` failure only counts the pages that died. Report each page and its reason, and don't save again to force it.
 6. If you can't open the site, `giantcontext:getContentText` shows the page's words in the default language as it would publish now. Tell the user you checked that and not the live page.
 
 If something went wrong, send the old values you kept.
